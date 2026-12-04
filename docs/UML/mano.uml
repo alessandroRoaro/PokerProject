@@ -1,0 +1,3062 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XPD:PROJECT xmlns:XPD="http://www.staruml.com" version="1">
+<XPD:HEADER>
+<XPD:SUBUNITS>
+</XPD:SUBUNITS>
+<XPD:PROFILES>
+<XPD:PROFILE>UMLStandard</XPD:PROFILE>
+</XPD:PROFILES>
+</XPD:HEADER>
+<XPD:BODY>
+<XPD:OBJ name="DocumentElement" type="UMLProject" guid="Fwxkg5q3a0mEc8CK2UHypwAA">
+<XPD:ATTR name="Title" type="string">Untitled</XPD:ATTR>
+<XPD:ATTR name="#OwnedElements" type="integer">5</XPD:ATTR>
+<XPD:OBJ name="OwnedElements[0]" type="UMLModel" guid="zMCL09NPrEyx2hoO9eP86gAA">
+<XPD:ATTR name="Name" type="string">Use Case Model</XPD:ATTR>
+<XPD:ATTR name="StereotypeProfile" type="string">UMLStandard</XPD:ATTR>
+<XPD:ATTR name="StereotypeName" type="string">useCaseModel</XPD:ATTR>
+<XPD:REF name="Namespace">Fwxkg5q3a0mEc8CK2UHypwAA</XPD:REF>
+<XPD:ATTR name="#OwnedDiagrams" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="OwnedDiagrams[0]" type="UMLUseCaseDiagram" guid="+Z5GCkuk2Uipp/YBSRVnSwAA">
+<XPD:ATTR name="Name" type="string">Main</XPD:ATTR>
+<XPD:REF name="DiagramOwner">zMCL09NPrEyx2hoO9eP86gAA</XPD:REF>
+<XPD:OBJ name="DiagramView" type="UMLUseCaseDiagramView" guid="lcSTfsfm4kOv9NVSLMyX7wAA">
+<XPD:REF name="Diagram">+Z5GCkuk2Uipp/YBSRVnSwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[1]" type="UMLModel" guid="pSZ0jm4YF0GTUQlYXdwsJAAA">
+<XPD:ATTR name="Name" type="string">Analysis Model</XPD:ATTR>
+<XPD:ATTR name="StereotypeProfile" type="string">UMLStandard</XPD:ATTR>
+<XPD:ATTR name="StereotypeName" type="string">analysisModel</XPD:ATTR>
+<XPD:REF name="Namespace">Fwxkg5q3a0mEc8CK2UHypwAA</XPD:REF>
+<XPD:ATTR name="#OwnedDiagrams" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="OwnedDiagrams[0]" type="UMLClassDiagram" guid="lTYSLVBbLUS7KiywPMmxtwAA">
+<XPD:ATTR name="Name" type="string">Main</XPD:ATTR>
+<XPD:ATTR name="DefaultDiagram" type="boolean">True</XPD:ATTR>
+<XPD:ATTR name="DiagramType" type="string">RobustnessDiagram</XPD:ATTR>
+<XPD:REF name="DiagramOwner">pSZ0jm4YF0GTUQlYXdwsJAAA</XPD:REF>
+<XPD:OBJ name="DiagramView" type="UMLClassDiagramView" guid="xp5KjecyHEabZRAVr08enQAA">
+<XPD:REF name="Diagram">lTYSLVBbLUS7KiywPMmxtwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[2]" type="UMLModel" guid="8Ajj4bPlDUKLVskRkvB7GwAA">
+<XPD:ATTR name="Name" type="string">Design Model</XPD:ATTR>
+<XPD:ATTR name="StereotypeProfile" type="string">UMLStandard</XPD:ATTR>
+<XPD:ATTR name="StereotypeName" type="string">designModel</XPD:ATTR>
+<XPD:REF name="Namespace">Fwxkg5q3a0mEc8CK2UHypwAA</XPD:REF>
+<XPD:ATTR name="#OwnedDiagrams" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="OwnedDiagrams[0]" type="UMLClassDiagram" guid="4WPEKzdk7UGZ01Iftb0DIwAA">
+<XPD:ATTR name="Name" type="string">Main</XPD:ATTR>
+<XPD:ATTR name="DefaultDiagram" type="boolean">True</XPD:ATTR>
+<XPD:REF name="DiagramOwner">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:OBJ name="DiagramView" type="UMLClassDiagramView" guid="QWlHg9n8y0+4EY6VXogH1QAA">
+<XPD:REF name="Diagram">4WPEKzdk7UGZ01Iftb0DIwAA</XPD:REF>
+<XPD:ATTR name="#OwnedViews" type="integer">30</XPD:ATTR>
+<XPD:OBJ name="OwnedViews[0]" type="UMLComponentView" guid="NYpfknC+PkibFbzAJ/Xv1QAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">clSilver</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">180</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">683</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">689</XPD:ATTR>
+<XPD:REF name="Model">kyUZ1mWT6Eihjwgu/wayBAAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="/dLxTfFPMU+BJgNbWHJcDAAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="A+UTd2htE02dMXyKCzUQ7gAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Mani</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="3Mv2sZXQok2ZDMi4JaofdAAA">
+<XPD:ATTR name="Text" type="string">&lt;&lt;component&gt;&gt;</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="XLF3d0ZU7UyakfV2vQel9wAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="ResidentCompartment" type="UMLResidentCompartmentView" guid="8q3vRJhXi0+nhdkJZQjnzwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">kyUZ1mWT6Eihjwgu/wayBAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[1]" type="UMLClassView" guid="wBaqbTQfBkqtDyE5HVrQXgAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">440</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">392</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">136</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">147</XPD:ATTR>
+<XPD:REF name="Model">XEi6pcOR5U+V/IwdPT3R4gAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="2S2cEm/JAk+bjTNmF7xBOgAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="UPIq5ZK8Rk6WHX5hliyvbwAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Mano</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="Smw9T60yN0y6rHIucLEPiwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="VL90+/5pIUCdoSmqZ/Q5wAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="nh28c3SMOkmVoav1xaPUYQAA">
+<XPD:REF name="Model">XEi6pcOR5U+V/IwdPT3R4gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OperationCompartment" type="UMLOperationCompartmentView" guid="p4BE7FsrxUq6FS/qSUpuYQAA">
+<XPD:REF name="Model">XEi6pcOR5U+V/IwdPT3R4gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TemplateParameterCompartment" type="UMLTemplateParameterCompartmentView" guid="rMwbTLG5I0CcaArJSzEpYQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">XEi6pcOR5U+V/IwdPT3R4gAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[2]" type="UMLClassView" guid="qGj492c9r0eyFpNFdkZTrAAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">716</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">116</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">141</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">69</XPD:ATTR>
+<XPD:REF name="Model">j0mhtGf37UmBfgltICzpZwAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="EVILQkO+ikCR/iCwY4SDYgAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="NlTwGkzZKUqqE5CaHxWU2gAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Azione</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="X6gap9iBeEC7apxOZPuVCQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="YdXmxo9SEkKnvrp/+835NAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="BbvXO+zkZUmu70IJOdlHGQAA">
+<XPD:REF name="Model">j0mhtGf37UmBfgltICzpZwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OperationCompartment" type="UMLOperationCompartmentView" guid="zEL0WIJOeE6gKkDZPArabQAA">
+<XPD:REF name="Model">j0mhtGf37UmBfgltICzpZwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TemplateParameterCompartment" type="UMLTemplateParameterCompartmentView" guid="NDHQ/g9l3ka0A5oiRKq4EwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">j0mhtGf37UmBfgltICzpZwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[3]" type="UMLClassView" guid="37Gk5lN7yES2UV+LJoOnPwAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">588</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">292</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">91</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">69</XPD:ATTR>
+<XPD:REF name="Model">eP1m/AywFUKAzYB1kTckZwAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="amihBXD2vUWRXSFmBrt5qwAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="I5imNP9HLU+hDsVI7KhMMQAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Carta</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="eE98K57Ft0mQmvdKIYHH+wAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="BzY9ybfGHkGoEIyg/5VZrgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="XZSUCj6i3EWnI0Kd2kdrsQAA">
+<XPD:REF name="Model">eP1m/AywFUKAzYB1kTckZwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OperationCompartment" type="UMLOperationCompartmentView" guid="xV/GXRbO6UyuXiWbKR/qcAAA">
+<XPD:REF name="Model">eP1m/AywFUKAzYB1kTckZwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TemplateParameterCompartment" type="UMLTemplateParameterCompartmentView" guid="qmImlyfK9UeifPeyfn+p7wAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">eP1m/AywFUKAzYB1kTckZwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[4]" type="UMLAssociationView" guid="4rKKQtNue02qYNdz5aSkUwAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">602,360;573,392</XPD:ATTR>
+<XPD:REF name="Model">o7Hus/QadE+/LT/JmIrTtwAA</XPD:REF>
+<XPD:REF name="Head">wBaqbTQfBkqtDyE5HVrQXgAA</XPD:REF>
+<XPD:REF name="Tail">37Gk5lN7yES2UV+LJoOnPwAA</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="k+Psxchz8Uux5qWzog4D7gAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">o7Hus/QadE+/LT/JmIrTtwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="lVWOJrt70kW655LhlsUudQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:REF name="Model">o7Hus/QadE+/LT/JmIrTtwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="+zgoOZFlmEyX//C+1t2IGwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">o7Hus/QadE+/LT/JmIrTtwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadRoleNameLabel" type="EdgeLabelView" guid="5Ps/A6nnE0ysMw0nIDkYdQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">j+D5iL+oVECm50cJAIZClAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailRoleNameLabel" type="EdgeLabelView" guid="cc/p80UkxESVSPpT/OfgigAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">QWPAhrwWvEWjRi2G4znMSAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadMultiplicityLabel" type="EdgeLabelView" guid="WhyZ1kISgUeeEg4+c4fwXAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">j+D5iL+oVECm50cJAIZClAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailMultiplicityLabel" type="EdgeLabelView" guid="Q9M8fzOLW0OdQ4qo3NfbkgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">QWPAhrwWvEWjRi2G4znMSAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadPropertyLabel" type="EdgeLabelView" guid="Elxa0wkQ9UW/XftqII9PewAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,785398163397448</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">40</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">j+D5iL+oVECm50cJAIZClAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailPropertyLabel" type="EdgeLabelView" guid="m41zKTBf20ODHt7JTB5GcAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,785398163397448</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">40</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">QWPAhrwWvEWjRi2G4znMSAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadQualifierCompartment" type="UMLQualifierCompartmentView" guid="1gVmSGJXNU6OLa30cEGHVQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">-996</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">-928</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">8</XPD:ATTR>
+<XPD:REF name="Model">j+D5iL+oVECm50cJAIZClAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailQualifierCompartment" type="UMLQualifierCompartmentView" guid="2Hns6w6gKE+htP9YlS24fwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">-996</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">-928</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">8</XPD:ATTR>
+<XPD:REF name="Model">QWPAhrwWvEWjRi2G4znMSAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[5]" type="UMLClassView" guid="YLS3agMRnEK1tqXpol2hIgAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">636</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">424</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">112</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">95</XPD:ATTR>
+<XPD:REF name="Model">nRVZ/3CPn0+v5/rqvIar4AAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="c5WnFUT3vUKJBwiKlEK17QAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="SSj0bKEA3kGidd77OEC8sAAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Giocatore</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="qQFfGsDaf0GbBHP23QZ+YAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="LN+NrNga+E6O9z+OwflxJAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="52OvEGJBZEus+h8xRFDKeQAA">
+<XPD:REF name="Model">nRVZ/3CPn0+v5/rqvIar4AAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OperationCompartment" type="UMLOperationCompartmentView" guid="zJ6l19CRykeM6pNcxR3P7gAA">
+<XPD:REF name="Model">nRVZ/3CPn0+v5/rqvIar4AAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TemplateParameterCompartment" type="UMLTemplateParameterCompartmentView" guid="dnazszsb5kebzdp68EyeigAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">nRVZ/3CPn0+v5/rqvIar4AAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[6]" type="UMLAssociationView" guid="lgMQuOPppE6NMbwEzar0egAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">636,469;575,467</XPD:ATTR>
+<XPD:REF name="Model">EqM9pPXBcE2d781giQ032QAA</XPD:REF>
+<XPD:REF name="Head">wBaqbTQfBkqtDyE5HVrQXgAA</XPD:REF>
+<XPD:REF name="Tail">YLS3agMRnEK1tqXpol2hIgAA</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="2dP8e9XRQUG8ZpNBjK59LAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">EqM9pPXBcE2d781giQ032QAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="3zOpGbqa4kmnJR+kbJrPvQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:REF name="Model">EqM9pPXBcE2d781giQ032QAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="4BukvMXedUKxuLBq+Do1xwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">EqM9pPXBcE2d781giQ032QAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadRoleNameLabel" type="EdgeLabelView" guid="6aEqCFo9D0S5E2E/Yxsy0AAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">GRSuyZwtdUaSrXiGChNWvQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailRoleNameLabel" type="EdgeLabelView" guid="ikoaroCm10Wcpb90dIc+vAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">GAJocktdLEyiKCEdALLtAAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadMultiplicityLabel" type="EdgeLabelView" guid="wn9INlVYwESnJi3WRkk6qgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">GRSuyZwtdUaSrXiGChNWvQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailMultiplicityLabel" type="EdgeLabelView" guid="uDO1+2JOIE6BmumvB5qOwQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">GAJocktdLEyiKCEdALLtAAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadPropertyLabel" type="EdgeLabelView" guid="Yl4DReStDUidfg8NTxZqTAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,785398163397448</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">40</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">GRSuyZwtdUaSrXiGChNWvQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailPropertyLabel" type="EdgeLabelView" guid="ZovZmQ7QNU6pFCV6X4Y7XwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,785398163397448</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">40</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">GAJocktdLEyiKCEdALLtAAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadQualifierCompartment" type="UMLQualifierCompartmentView" guid="1PvVme0v+EObq5pdIIAIhQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">-996</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">-928</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">8</XPD:ATTR>
+<XPD:REF name="Model">GRSuyZwtdUaSrXiGChNWvQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailQualifierCompartment" type="UMLQualifierCompartmentView" guid="RvKQw2Ni2UOa4Y0j0N3h9AAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">-996</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">-928</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">8</XPD:ATTR>
+<XPD:REF name="Model">GAJocktdLEyiKCEdALLtAAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[7]" type="UMLAssociationView" guid="gAtVLrv840KsnXF0SL1l0AAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">647,360;672,424</XPD:ATTR>
+<XPD:REF name="Model">am04xBjSJke4oo/C/TpseQAA</XPD:REF>
+<XPD:REF name="Head">YLS3agMRnEK1tqXpol2hIgAA</XPD:REF>
+<XPD:REF name="Tail">37Gk5lN7yES2UV+LJoOnPwAA</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="1t9Y+HsCN0GXSih4KAfVKAAA">
+<XPD:ATTR name="Alpha" type="real">1,75678202888998</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">32,0156211871642</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">possiede</XPD:ATTR>
+<XPD:REF name="Model">am04xBjSJke4oo/C/TpseQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="YWBoQ1wARkGDq43feV6jhQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:REF name="Model">am04xBjSJke4oo/C/TpseQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="CmgG8HhKHEOqZZsdso9NmwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">am04xBjSJke4oo/C/TpseQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadRoleNameLabel" type="EdgeLabelView" guid="Do4plfMWuk+62i7uuqYVlAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">xpnbS7V430+0Itm0+BlFGwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailRoleNameLabel" type="EdgeLabelView" guid="EMVlsdD73U6HLdDCAN+0LAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">8FPmznDAC0O4q08T/jRR1gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadMultiplicityLabel" type="EdgeLabelView" guid="o1wWtR5sRkynGNcO40Nv6QAA">
+<XPD:ATTR name="Alpha" type="real">0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">1</XPD:ATTR>
+<XPD:REF name="Model">xpnbS7V430+0Itm0+BlFGwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailMultiplicityLabel" type="EdgeLabelView" guid="buh5bJhNBUyLz/ZqWGDc9gAA">
+<XPD:ATTR name="Alpha" type="real">-0,637904650533532</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">16,6433169770932</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">2</XPD:ATTR>
+<XPD:REF name="Model">8FPmznDAC0O4q08T/jRR1gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadPropertyLabel" type="EdgeLabelView" guid="4PpqpjX4ykaNWz632f9LoAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,785398163397448</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">40</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">xpnbS7V430+0Itm0+BlFGwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailPropertyLabel" type="EdgeLabelView" guid="92ALW2jOv0iCcun/8K7OiAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,785398163397448</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">40</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">8FPmznDAC0O4q08T/jRR1gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadQualifierCompartment" type="UMLQualifierCompartmentView" guid="c8g9cFZ/yUG4XAFWzDoStQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">-996</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">-928</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">8</XPD:ATTR>
+<XPD:REF name="Model">xpnbS7V430+0Itm0+BlFGwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailQualifierCompartment" type="UMLQualifierCompartmentView" guid="IIvqmMQs1Eax7dP9u4PGcAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">-996</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">-928</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">8</XPD:ATTR>
+<XPD:REF name="Model">8FPmznDAC0O4q08T/jRR1gAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[8]" type="UMLClassView" guid="u5sGw5vBMUeRa/EgU0gwVwAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">372</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">252</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">122</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">82</XPD:ATTR>
+<XPD:REF name="Model">ZHkGHeLYrka8yYLAwNJP/AAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="hGfKHyRbtEyrrC5dClcOCgAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="gMVgvNVpeEacOXmo3IypjQAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">ManoCash</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="yvbyGJqspEO2Ob1WjT4EhQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="reNz2leaB0iTItyX1YSybwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="6pqiFI0a/0uDXT8NRd14kQAA">
+<XPD:REF name="Model">ZHkGHeLYrka8yYLAwNJP/AAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OperationCompartment" type="UMLOperationCompartmentView" guid="0S7MS1ot4EuI4qhp7569AgAA">
+<XPD:REF name="Model">ZHkGHeLYrka8yYLAwNJP/AAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TemplateParameterCompartment" type="UMLTemplateParameterCompartmentView" guid="Wwl2xg0CxUSHwuE8w5R7YwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">ZHkGHeLYrka8yYLAwNJP/AAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[9]" type="UMLClassView" guid="nEIWCH4WHkqu+Yp/pWaeRAAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">284</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">528</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">115</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">82</XPD:ATTR>
+<XPD:REF name="Model">T5m4l3jmkUixVDDswp7NnAAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="3TGLv1NjLEO6KIMoL4LAwwAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="3eL+Hd03A0+fKRu5F8HzWwAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">ManoTorneo</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="PSrgybGneUKu4flNxKKwqwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="P4PRPUbz4069lz5jDnE0QQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="ckUm9PlCv0CHKVJX9oO8CgAA">
+<XPD:REF name="Model">T5m4l3jmkUixVDDswp7NnAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OperationCompartment" type="UMLOperationCompartmentView" guid="tdujK2JUPE2sa577+2vxsAAA">
+<XPD:REF name="Model">T5m4l3jmkUixVDDswp7NnAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TemplateParameterCompartment" type="UMLTemplateParameterCompartmentView" guid="JdEYpZHhh0e9BXovY46HgQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">T5m4l3jmkUixVDDswp7NnAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[10]" type="UMLGeneralizationView" guid="hYswzSH/u0i/npzKN+YcUgAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">450,333;475,392</XPD:ATTR>
+<XPD:REF name="Model">5MnhV3jcYUO6Ex4SjB28+wAA</XPD:REF>
+<XPD:REF name="Head">wBaqbTQfBkqtDyE5HVrQXgAA</XPD:REF>
+<XPD:REF name="Tail">u5sGw5vBMUeRa/EgU0gwVwAA</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="nFCLBnwqv0KOQNLsNjd18AAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">5MnhV3jcYUO6Ex4SjB28+wAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="J44hxAhO10KXHTCx53OhDgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:REF name="Model">5MnhV3jcYUO6Ex4SjB28+wAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="bnPaWmWarEaUQ8kxC7QPSAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">5MnhV3jcYUO6Ex4SjB28+wAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[11]" type="UMLGeneralizationView" guid="o25Mj6WR6kWyItgm8tALCwAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">398,533;440,507</XPD:ATTR>
+<XPD:REF name="Model">ToL2YY+kNkCVyLVIqvHEsgAA</XPD:REF>
+<XPD:REF name="Head">wBaqbTQfBkqtDyE5HVrQXgAA</XPD:REF>
+<XPD:REF name="Tail">nEIWCH4WHkqu+Yp/pWaeRAAA</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="pShQKHehl0ydWyplCvQyugAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">ToL2YY+kNkCVyLVIqvHEsgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="LeNq+pHjxUiDNfyCpScBZwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:REF name="Model">ToL2YY+kNkCVyLVIqvHEsgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="WZ6ZayftPE+nsuy852BoPwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">ToL2YY+kNkCVyLVIqvHEsgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[12]" type="UMLClassView" guid="ETo/OmD4GEmcxmNfnGCQDwAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">112</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">292</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">98</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">199</XPD:ATTR>
+<XPD:REF name="Model">P6IC4acziE+KpkN9D8WkUwAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="6KlJsLDP50y8uj81867qOQAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="YaL6FpVVBUSMXK7pDGD+tAAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Torneo</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="Kimyfa0M20WTolh2GNmnPAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="q/GbcuPaakGC3NUPoKlVoAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="bF91wSMTxk2mMQLpyX7n5QAA">
+<XPD:REF name="Model">P6IC4acziE+KpkN9D8WkUwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OperationCompartment" type="UMLOperationCompartmentView" guid="8nUQmuQbxUa54ud5Ob51MQAA">
+<XPD:REF name="Model">P6IC4acziE+KpkN9D8WkUwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TemplateParameterCompartment" type="UMLTemplateParameterCompartmentView" guid="Cw+7sbgOWk23n+AXWnvGqAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">P6IC4acziE+KpkN9D8WkUwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[13]" type="UMLAssociationView" guid="s9/X3QfJLki9Zb95RVre9wAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">300,528;209,439</XPD:ATTR>
+<XPD:REF name="Model">XusGin1AhkuRyP3rM2nVxgAA</XPD:REF>
+<XPD:REF name="Head">ETo/OmD4GEmcxmNfnGCQDwAA</XPD:REF>
+<XPD:REF name="Tail">nEIWCH4WHkqu+Yp/pWaeRAAA</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="/5Ex0YyMBkaVF/BOm+ZLbgAA">
+<XPD:ATTR name="Alpha" type="real">1,26109368638233</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">29,1204395571221</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">contiene</XPD:ATTR>
+<XPD:REF name="Model">XusGin1AhkuRyP3rM2nVxgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="SouO8BCrvkuOf7RrCQYL2wAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:REF name="Model">XusGin1AhkuRyP3rM2nVxgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="a4WrmlpZCki2QcFLs+56LwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">XusGin1AhkuRyP3rM2nVxgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadRoleNameLabel" type="EdgeLabelView" guid="l+xFiJTQL0uo3WAQBxBQGgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">q1y4Rh+FkUuVMAH1qfi1cAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailRoleNameLabel" type="EdgeLabelView" guid="aYM3UtX5eE22yF3siuLpCwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">yLSDL/4Te0CY7Pw77G8yBgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadMultiplicityLabel" type="EdgeLabelView" guid="z0AT9gYRrkuHQxIW5vo9YgAA">
+<XPD:ATTR name="Alpha" type="real">0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">1</XPD:ATTR>
+<XPD:REF name="Model">q1y4Rh+FkUuVMAH1qfi1cAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailMultiplicityLabel" type="EdgeLabelView" guid="LpT7pYih9UyAslG/W7Tx6AAA">
+<XPD:ATTR name="Alpha" type="real">5,01879618452399</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">17,8044938147649</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">1..*</XPD:ATTR>
+<XPD:REF name="Model">yLSDL/4Te0CY7Pw77G8yBgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadPropertyLabel" type="EdgeLabelView" guid="a40hWId6uEeew5F39zR5CQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,785398163397448</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">40</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">q1y4Rh+FkUuVMAH1qfi1cAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailPropertyLabel" type="EdgeLabelView" guid="I4ATcP9bg0OJOQDRBa5PvwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,785398163397448</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">40</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">yLSDL/4Te0CY7Pw77G8yBgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadQualifierCompartment" type="UMLQualifierCompartmentView" guid="+/tMbZXBsE+AnxIxLNVoOQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">-996</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">-928</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">8</XPD:ATTR>
+<XPD:REF name="Model">q1y4Rh+FkUuVMAH1qfi1cAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailQualifierCompartment" type="UMLQualifierCompartmentView" guid="8XiK6mqvF0aGiD4BmYf2RAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">-996</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">-928</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">8</XPD:ATTR>
+<XPD:REF name="Model">yLSDL/4Te0CY7Pw77G8yBgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[14]" type="UMLClassView" guid="2T9aPiHcLUG+57sDH9B06gAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">284</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">20</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">118</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">108</XPD:ATTR>
+<XPD:REF name="Model">j31mt8LH5UOAFW/YcTvMNQAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="knL9TWYcQk+bJbGrBr1NEwAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="ILZNgwhAVEWztT8267Hm+gAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Sessione</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="ZOEqH+n6/UCeVjc2e9lvlgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="+2g0AijxDU20U8W0Kff7bQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="38KKVEg8SkCd9aaqDPYvjwAA">
+<XPD:REF name="Model">j31mt8LH5UOAFW/YcTvMNQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OperationCompartment" type="UMLOperationCompartmentView" guid="X5PRPKmtlUOExq1gYWxaNwAA">
+<XPD:REF name="Model">j31mt8LH5UOAFW/YcTvMNQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TemplateParameterCompartment" type="UMLTemplateParameterCompartmentView" guid="TLdcBJDgpE25tZywUG/aYwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">j31mt8LH5UOAFW/YcTvMNQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[15]" type="UMLClassView" guid="a1JGQ7S4F0+zgsGCNJKn4AAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">480</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">116</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">187</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">69</XPD:ATTR>
+<XPD:REF name="Model">tUvquDfkRkKoz1jKGkyJAAAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="nItIewXMmUy4R0qBEP6a2wAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="vgfYmpkF+Uu8MPaD3OosrAAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Street</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="4kFEIVvWL0mDUPpnkCm/OAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="qPrmSrRO0ECIiHzDXVsEmwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="lBb9NTwEMUim4Hb4DpuaCgAA">
+<XPD:REF name="Model">tUvquDfkRkKoz1jKGkyJAAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OperationCompartment" type="UMLOperationCompartmentView" guid="YiSwqgoEY0e4HkBE0VUh1QAA">
+<XPD:REF name="Model">tUvquDfkRkKoz1jKGkyJAAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TemplateParameterCompartment" type="UMLTemplateParameterCompartmentView" guid="IRONPKIYakm8vu3GHmNw1wAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">tUvquDfkRkKoz1jKGkyJAAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[16]" type="UMLClassView" guid="tRO7Pex64ky0fQGg9yDfFwAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">736</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">264</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">127</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">82</XPD:ATTR>
+<XPD:REF name="Model">n5epoQcjuEiQbFRHj3cd2gAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="4sgJTlst6UWnMKX6pXZMHQAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="VxFeZGMCOU67hcY48XvwKwAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">GiocatoreStreet</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="soOfCotrOEiHbjYb4kwI4wAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="UC8CKw4oMUGVPQtxFcg9mwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="7F6b6MVUl0ChisazKHi/DgAA">
+<XPD:REF name="Model">n5epoQcjuEiQbFRHj3cd2gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OperationCompartment" type="UMLOperationCompartmentView" guid="jG1+qzyGfE2fjHPyepx2rgAA">
+<XPD:REF name="Model">n5epoQcjuEiQbFRHj3cd2gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TemplateParameterCompartment" type="UMLTemplateParameterCompartmentView" guid="tZGkm+MjPUytDUlMkHfWsQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">n5epoQcjuEiQbFRHj3cd2gAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[17]" type="UMLAssociationView" guid="BAJfVCG6Ck2+BPvRznYvnQAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">740,264;623,184</XPD:ATTR>
+<XPD:REF name="Model">DS7d4vTYn0eZcWnWMn6zIwAA</XPD:REF>
+<XPD:REF name="Head">a1JGQ7S4F0+zgsGCNJKn4AAA</XPD:REF>
+<XPD:REF name="Tail">tRO7Pex64ky0fQGg9yDfFwAA</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="0jRKVeoAT0iyNO6Jt8vOKAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">DS7d4vTYn0eZcWnWMn6zIwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="3+bMQn/bN0itQ+wpzYB0xwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:REF name="Model">DS7d4vTYn0eZcWnWMn6zIwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="u+W7UJQ/q0KUDO+r5qLGyQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">DS7d4vTYn0eZcWnWMn6zIwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadRoleNameLabel" type="EdgeLabelView" guid="faN86XfeP0S39bJr1VYRSQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">Phcv5yobI0alwu1nJkoVnQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailRoleNameLabel" type="EdgeLabelView" guid="uTJKMAwj+kiHFeXSmbnIbAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">xBkvXCY2ZEuwIl0OkSGYwAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadMultiplicityLabel" type="EdgeLabelView" guid="txfUkK8/u0OGTjRlTBWGwQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">Phcv5yobI0alwu1nJkoVnQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailMultiplicityLabel" type="EdgeLabelView" guid="5por7g1rjEyaqnOsvQHrkwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">xBkvXCY2ZEuwIl0OkSGYwAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadPropertyLabel" type="EdgeLabelView" guid="2AC5QT4qy0OG4AYISATyUQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,785398163397448</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">40</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">Phcv5yobI0alwu1nJkoVnQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailPropertyLabel" type="EdgeLabelView" guid="5Ag7crRBokODwbkODSzRPgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,785398163397448</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">40</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">xBkvXCY2ZEuwIl0OkSGYwAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadQualifierCompartment" type="UMLQualifierCompartmentView" guid="y1Bj9vNs2U6/CNptWXZbjwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">-996</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">-928</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">8</XPD:ATTR>
+<XPD:REF name="Model">Phcv5yobI0alwu1nJkoVnQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailQualifierCompartment" type="UMLQualifierCompartmentView" guid="p5+d24Fan0GCuluI2sRqtwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">-996</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">-928</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">8</XPD:ATTR>
+<XPD:REF name="Model">xBkvXCY2ZEuwIl0OkSGYwAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[18]" type="UMLAssociationView" guid="vrhIitKdWEeGtGRZkmQk9AAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">789,184;796,264</XPD:ATTR>
+<XPD:REF name="Model">bW5mj0djLUyTTPUgCFidgQAA</XPD:REF>
+<XPD:REF name="Head">tRO7Pex64ky0fQGg9yDfFwAA</XPD:REF>
+<XPD:REF name="Tail">qGj492c9r0eyFpNFdkZTrAAA</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="59qujlPnLUecXEAnb2/2LAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">bW5mj0djLUyTTPUgCFidgQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="2dti+npRZUiK9gqwmezFCwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:REF name="Model">bW5mj0djLUyTTPUgCFidgQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="AlYTu38vKEK/dX/73azhwgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">bW5mj0djLUyTTPUgCFidgQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadRoleNameLabel" type="EdgeLabelView" guid="MPqvbEmpxEmrTS0FNjcpgwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">C0ixKLG0/ESKoMuLCDT6fwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailRoleNameLabel" type="EdgeLabelView" guid="NRKGc/xngE6FHFzpZe6pBwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">OR4iXf2JFUWMHSz/Yv1F+QAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadMultiplicityLabel" type="EdgeLabelView" guid="ToLwZOkumkehHGBNVWJuGAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">C0ixKLG0/ESKoMuLCDT6fwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailMultiplicityLabel" type="EdgeLabelView" guid="FC7Gbo7WL0Oyelu5GddbZAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">OR4iXf2JFUWMHSz/Yv1F+QAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadPropertyLabel" type="EdgeLabelView" guid="1veoneg4GEifk/HQnlPpTQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,785398163397448</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">40</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">C0ixKLG0/ESKoMuLCDT6fwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailPropertyLabel" type="EdgeLabelView" guid="wBhoTHghs0mv5YpYxhjPhwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,785398163397448</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">40</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">OR4iXf2JFUWMHSz/Yv1F+QAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadQualifierCompartment" type="UMLQualifierCompartmentView" guid="mLpqCB1RaUK+1LqBYI20OgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">-996</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">-928</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">8</XPD:ATTR>
+<XPD:REF name="Model">C0ixKLG0/ESKoMuLCDT6fwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailQualifierCompartment" type="UMLQualifierCompartmentView" guid="VfYGhjv+r0+LtL0t/9Hf3gAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">-996</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">-928</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">8</XPD:ATTR>
+<XPD:REF name="Model">OR4iXf2JFUWMHSz/Yv1F+QAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[19]" type="UMLAssociationView" guid="xNQXI15Q70aebSEldiN94gAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">566,184;522,392</XPD:ATTR>
+<XPD:REF name="Model">X9wIph0/BUyZouiDopImdwAA</XPD:REF>
+<XPD:REF name="Head">wBaqbTQfBkqtDyE5HVrQXgAA</XPD:REF>
+<XPD:REF name="Tail">a1JGQ7S4F0+zgsGCNJKn4AAA</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="dSgAUekg10K469nrIhi8CgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">X9wIph0/BUyZouiDopImdwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="UnQpAQgL6UmGq3EnEZowkgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:REF name="Model">X9wIph0/BUyZouiDopImdwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="Kbd3A8BWcEK4HQmg30DVpAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">X9wIph0/BUyZouiDopImdwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadRoleNameLabel" type="EdgeLabelView" guid="f12dX26lwkSPEH6kNOnk+gAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">2F1q6Fvqf0WzJKzl8AFJxQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailRoleNameLabel" type="EdgeLabelView" guid="ajw98ZwEbEuF2nSjGxVRegAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">4s5uvWNQr0eXaCUdlNni3wAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadMultiplicityLabel" type="EdgeLabelView" guid="hl2LjIBbE0OLT1Y6iZT56gAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">2F1q6Fvqf0WzJKzl8AFJxQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailMultiplicityLabel" type="EdgeLabelView" guid="lbd5aNV/b0iPoZVnL6T62QAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">4s5uvWNQr0eXaCUdlNni3wAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadPropertyLabel" type="EdgeLabelView" guid="owZmDBgpt0aPbL1SNY3dVwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,785398163397448</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">40</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">2F1q6Fvqf0WzJKzl8AFJxQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailPropertyLabel" type="EdgeLabelView" guid="JY1bSBxArk2vvetznq/DjwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,785398163397448</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">40</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">4s5uvWNQr0eXaCUdlNni3wAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadQualifierCompartment" type="UMLQualifierCompartmentView" guid="+k2V3k8fAU6JdVNFayfHjgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">-996</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">-928</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">8</XPD:ATTR>
+<XPD:REF name="Model">2F1q6Fvqf0WzJKzl8AFJxQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailQualifierCompartment" type="UMLQualifierCompartmentView" guid="ehLMgp8hqUmrfQQXQxorvgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">-996</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">-928</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">8</XPD:ATTR>
+<XPD:REF name="Model">4s5uvWNQr0eXaCUdlNni3wAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[20]" type="UMLAssociationView" guid="98GpFeKE50uXCRhqz3ag3QAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">721,424;772,345</XPD:ATTR>
+<XPD:REF name="Model">eoG8T8xyaEqIbqu1yi9GpgAA</XPD:REF>
+<XPD:REF name="Head">tRO7Pex64ky0fQGg9yDfFwAA</XPD:REF>
+<XPD:REF name="Tail">YLS3agMRnEK1tqXpol2hIgAA</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="dCvmzYhm6ES3Mf6K1x43dwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">eoG8T8xyaEqIbqu1yi9GpgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="KadziklS6ECrexotj4qZ4AAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:REF name="Model">eoG8T8xyaEqIbqu1yi9GpgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="bbyMp5cTAEmjkFBa/k25QwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">eoG8T8xyaEqIbqu1yi9GpgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadRoleNameLabel" type="EdgeLabelView" guid="oBtqaf630UKIR/8JrXZxUAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">2EezP2JYSkuZcFyYQC7ZfgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailRoleNameLabel" type="EdgeLabelView" guid="PTdzF3AgJUmr5Sm/lHQiXgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">27vAqkxD2Uuen+u+HWFF3gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadMultiplicityLabel" type="EdgeLabelView" guid="59js8mj6Yk+GCq/56cHeUAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">2EezP2JYSkuZcFyYQC7ZfgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailMultiplicityLabel" type="EdgeLabelView" guid="fECANzdOF0ykjfodk9d6qwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">27vAqkxD2Uuen+u+HWFF3gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadPropertyLabel" type="EdgeLabelView" guid="+CxHI6zMMk2VnT7j70jiLgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,785398163397448</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">40</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">2EezP2JYSkuZcFyYQC7ZfgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailPropertyLabel" type="EdgeLabelView" guid="mZE0UqL+u0++SO21SvmyjgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,785398163397448</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">40</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">27vAqkxD2Uuen+u+HWFF3gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadQualifierCompartment" type="UMLQualifierCompartmentView" guid="yNrL9AzyxEqaLxexI8lVTgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">-996</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">-928</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">8</XPD:ATTR>
+<XPD:REF name="Model">2EezP2JYSkuZcFyYQC7ZfgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailQualifierCompartment" type="UMLQualifierCompartmentView" guid="7PrRmdQ/nk+j8DWJppieBAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">-996</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">-928</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">8</XPD:ATTR>
+<XPD:REF name="Model">27vAqkxD2Uuen+u+HWFF3gAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[21]" type="UMLClassView" guid="Ir+GsOCdDUCR2T2PAZwksgAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">360</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">160</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">111</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">56</XPD:ATTR>
+<XPD:REF name="Model">QZQ5I/t/oEKvvvCbWIFArwAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="utcT75x3v0+mbu/8Cd+lmQAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="ISRvDXxYt0SBcHulzegA3gAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">SessioneCash</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="8A/sx7kI60OTljnJToBY4QAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="uvKYCDMYRkeXzqBrXZjM8QAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="RblgEy4JZkq0LxZIjUVP0QAA">
+<XPD:REF name="Model">QZQ5I/t/oEKvvvCbWIFArwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OperationCompartment" type="UMLOperationCompartmentView" guid="4AdKXxS7IE+xsbP9eGuccQAA">
+<XPD:REF name="Model">QZQ5I/t/oEKvvvCbWIFArwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TemplateParameterCompartment" type="UMLTemplateParameterCompartmentView" guid="wrvdtsqT/U+K411KusofKQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">QZQ5I/t/oEKvvvCbWIFArwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[22]" type="UMLClassView" guid="OnKxmNJf3UeDqVKCwzvE7wAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">240</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">156</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">109</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">95</XPD:ATTR>
+<XPD:REF name="Model">4L7fyI1niUKoICC1/dbKBAAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="7DR+BwqdZEasxB1k90bFOQAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="sOy15DUhR0+pPARYhUJTdAAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">SessioneTour</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="gGUte/bpVEyHKaHYZYJe9QAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="Mflp2Pwtb0GWbfZhJFNT+QAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="kGUaPogGS0ais+8x2dp9qAAA">
+<XPD:REF name="Model">4L7fyI1niUKoICC1/dbKBAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OperationCompartment" type="UMLOperationCompartmentView" guid="42YXingo4k2RVCVCuB8aVAAA">
+<XPD:REF name="Model">4L7fyI1niUKoICC1/dbKBAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TemplateParameterCompartment" type="UMLTemplateParameterCompartmentView" guid="BhyXpyiBZUWTmsaT/loHRQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">4L7fyI1niUKoICC1/dbKBAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[23]" type="UMLGeneralizationView" guid="cvv3kVZoy06i1bTsRq+nDQAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">398,160;377,127</XPD:ATTR>
+<XPD:REF name="Model">IltS5cCTa0aSaCpDdMAk9gAA</XPD:REF>
+<XPD:REF name="Head">2T9aPiHcLUG+57sDH9B06gAA</XPD:REF>
+<XPD:REF name="Tail">Ir+GsOCdDUCR2T2PAZwksgAA</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="EFrJMPQDI0CuBHSbQsOw0AAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">IltS5cCTa0aSaCpDdMAk9gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="02k5eJN7R0iUaGiWGqy30gAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:REF name="Model">IltS5cCTa0aSaCpDdMAk9gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="YczbXFgKrUCiLQg4x8X7wAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">IltS5cCTa0aSaCpDdMAk9gAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[24]" type="UMLGeneralizationView" guid="gfMPNfMDB0W/rDu/NDiHQgAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">311,156;322,127</XPD:ATTR>
+<XPD:REF name="Model">vE5nAUUXw0KJZJucA/+7SAAA</XPD:REF>
+<XPD:REF name="Head">2T9aPiHcLUG+57sDH9B06gAA</XPD:REF>
+<XPD:REF name="Tail">OnKxmNJf3UeDqVKCwzvE7wAA</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="PWin5VU6Ykef5ojm/lEAZgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">vE5nAUUXw0KJZJucA/+7SAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="mh9jWKTLGU26EnfXxAmWxQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:REF name="Model">vE5nAUUXw0KJZJucA/+7SAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="jBqJ3jmkFkGnkMKxnBGjxAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">vE5nAUUXw0KJZJucA/+7SAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[25]" type="UMLAssociationView" guid="EDanbopG0EGLfcy7+scJ1gAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">426,252;420,215</XPD:ATTR>
+<XPD:REF name="Model">iRYb7E8b2EyEwR5qUkuoMQAA</XPD:REF>
+<XPD:REF name="Head">Ir+GsOCdDUCR2T2PAZwksgAA</XPD:REF>
+<XPD:REF name="Tail">u5sGw5vBMUeRa/EgU0gwVwAA</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="cPBoviACGEWdiqbrzl3kHQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">iRYb7E8b2EyEwR5qUkuoMQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="qqMcE1RbPUe2uivP7tZqEQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:REF name="Model">iRYb7E8b2EyEwR5qUkuoMQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="1dJ2iZL8r0OOy9+2NkJiMQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">iRYb7E8b2EyEwR5qUkuoMQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadRoleNameLabel" type="EdgeLabelView" guid="NwDzmcaWnEupRhNYMobeYAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">bQR/SylKPE+KM4lCcQHjqQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailRoleNameLabel" type="EdgeLabelView" guid="XmCS62r+aU6mWYIhiNnK+gAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">zFn947T00EyWotrifDOpxwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadMultiplicityLabel" type="EdgeLabelView" guid="q3Go4GxBVUez1WzzNnNbyAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">bQR/SylKPE+KM4lCcQHjqQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailMultiplicityLabel" type="EdgeLabelView" guid="1IeWIxFI+kGqWhdPqRx0HAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">zFn947T00EyWotrifDOpxwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadPropertyLabel" type="EdgeLabelView" guid="giUL4MqH0kWFcgm3/4LQbQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,785398163397448</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">40</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">bQR/SylKPE+KM4lCcQHjqQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailPropertyLabel" type="EdgeLabelView" guid="10XYS65y5EylLK7y6nivsAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,785398163397448</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">40</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">zFn947T00EyWotrifDOpxwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadQualifierCompartment" type="UMLQualifierCompartmentView" guid="R295WIY6rUqQ0zRjRf66/AAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">-1000</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">-1000</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">8</XPD:ATTR>
+<XPD:REF name="Model">bQR/SylKPE+KM4lCcQHjqQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailQualifierCompartment" type="UMLQualifierCompartmentView" guid="ILy4RjdmmkeZnNewzrYNNAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">-1000</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">-1000</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">8</XPD:ATTR>
+<XPD:REF name="Model">zFn947T00EyWotrifDOpxwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[26]" type="UMLAssociationView" guid="X4u4aucnwk+OTHCcFyUO6gAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">209,322;260,250</XPD:ATTR>
+<XPD:REF name="Model">jxR6rC1IZEGd/2eJyOxU7QAA</XPD:REF>
+<XPD:REF name="Head">OnKxmNJf3UeDqVKCwzvE7wAA</XPD:REF>
+<XPD:REF name="Tail">ETo/OmD4GEmcxmNfnGCQDwAA</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="QdGtqTr8zUio+VN4Qo8ApwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">jxR6rC1IZEGd/2eJyOxU7QAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="W6+2Wy4dmE+QPneLAqSUTgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:REF name="Model">jxR6rC1IZEGd/2eJyOxU7QAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="HauM/jXAOEeR2mrjGA/dYwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">jxR6rC1IZEGd/2eJyOxU7QAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadRoleNameLabel" type="EdgeLabelView" guid="X0SscDXk1k6MxXEmyJ9Y/AAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">qJX5mYYzn0O1Eqq/VMTYzgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailRoleNameLabel" type="EdgeLabelView" guid="eZ3pTuaN5kG1UzDH5FlwzgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">nSUQm54tlUOfXa4x9VvUhQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadMultiplicityLabel" type="EdgeLabelView" guid="hFUr8NCM2EqlGG/K3DA/RQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">qJX5mYYzn0O1Eqq/VMTYzgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailMultiplicityLabel" type="EdgeLabelView" guid="RCCzHzDGcE28oW0F7sVREgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">nSUQm54tlUOfXa4x9VvUhQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadPropertyLabel" type="EdgeLabelView" guid="30salCqTW02DZXDFy0sTDgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,785398163397448</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">40</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">qJX5mYYzn0O1Eqq/VMTYzgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailPropertyLabel" type="EdgeLabelView" guid="uPoRiYuU9UO7bQVkQ4MF3wAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,785398163397448</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">40</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">nSUQm54tlUOfXa4x9VvUhQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadQualifierCompartment" type="UMLQualifierCompartmentView" guid="21INIiYjGUmugPCVoBIR1gAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">-1000</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">-1000</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">8</XPD:ATTR>
+<XPD:REF name="Model">qJX5mYYzn0O1Eqq/VMTYzgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailQualifierCompartment" type="UMLQualifierCompartmentView" guid="GkennSMCJ0qRF75iWGJv2AAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">-1000</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">-1000</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">8</XPD:ATTR>
+<XPD:REF name="Model">nSUQm54tlUOfXa4x9VvUhQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[27]" type="UMLClassView" guid="dPgLhUpHOE2D6SMgvsaiywAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">248</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">376</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">139</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">82</XPD:ATTR>
+<XPD:REF name="Model">NiOGyPStpESY6Q/MRXnNpgAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="K+jc1vblXUCu8yVRKB/I9gAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="RRM/Dc/aXkiC1jxOogc6VQAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Alias</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="sqbVggci+k6XZjDJPqMIZwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="sPGExDeVlUiYsZtMSUowjgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="AttributeCompartment" type="UMLAttributeCompartmentView" guid="G0C2ilspC0yhj0dK/POUfAAA">
+<XPD:REF name="Model">NiOGyPStpESY6Q/MRXnNpgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OperationCompartment" type="UMLOperationCompartmentView" guid="CuaYJiJd402jnLZT5CVqlwAA">
+<XPD:REF name="Model">NiOGyPStpESY6Q/MRXnNpgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TemplateParameterCompartment" type="UMLTemplateParameterCompartmentView" guid="1NBUGXS09Eqfh2Q7wf9gvgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">NiOGyPStpESY6Q/MRXnNpgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[28]" type="UMLAssociationView" guid="Uej6h+Dv/UqrFe6ILu/8QQAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">248,405;209,399</XPD:ATTR>
+<XPD:REF name="Model">wV8ZxvM5OkKnkWatddNjjQAA</XPD:REF>
+<XPD:REF name="Head">ETo/OmD4GEmcxmNfnGCQDwAA</XPD:REF>
+<XPD:REF name="Tail">dPgLhUpHOE2D6SMgvsaiywAA</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="zYERchOm4EuW8GGzCIIFJAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">wV8ZxvM5OkKnkWatddNjjQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="kvvuacB290SMM54XgeDpHwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:REF name="Model">wV8ZxvM5OkKnkWatddNjjQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="XXZ5NdQOG0yAHj022SXESQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">wV8ZxvM5OkKnkWatddNjjQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadRoleNameLabel" type="EdgeLabelView" guid="GCr+PMjQm02gHTN+4XnGnAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">gfz3V8+lFE6Ugl3Ms0whiwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailRoleNameLabel" type="EdgeLabelView" guid="R8eGZIlSpUKHAkmwebc32QAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">PDQQ2PAn/0eIKdh3YcY+4gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadMultiplicityLabel" type="EdgeLabelView" guid="xPNOC6fy6kGDxoLPoHEpbAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">gfz3V8+lFE6Ugl3Ms0whiwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailMultiplicityLabel" type="EdgeLabelView" guid="lBvs1yQziEKDnPN5artz4wAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">PDQQ2PAn/0eIKdh3YcY+4gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadPropertyLabel" type="EdgeLabelView" guid="IWFtkYp+EUihVTS/jVdFQAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,785398163397448</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">40</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">gfz3V8+lFE6Ugl3Ms0whiwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailPropertyLabel" type="EdgeLabelView" guid="QzXr9jB4/ku4ZDa5YxEkLwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,785398163397448</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">40</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">PDQQ2PAn/0eIKdh3YcY+4gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadQualifierCompartment" type="UMLQualifierCompartmentView" guid="ZrURZhzjWE2y8sV/KMe/SQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">-1000</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">-1000</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">8</XPD:ATTR>
+<XPD:REF name="Model">gfz3V8+lFE6Ugl3Ms0whiwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailQualifierCompartment" type="UMLQualifierCompartmentView" guid="EfIzEQwwKEKBAZNI7xc9CAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">-1000</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">-1000</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">8</XPD:ATTR>
+<XPD:REF name="Model">PDQQ2PAn/0eIKdh3YcY+4gAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[29]" type="UMLAssociationView" guid="NM45dCTAH0WNcyVYkN9yTAAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">354,376;394,333</XPD:ATTR>
+<XPD:REF name="Model">k8XxEERSAk2x9VOBYLI9vAAA</XPD:REF>
+<XPD:REF name="Head">u5sGw5vBMUeRa/EgU0gwVwAA</XPD:REF>
+<XPD:REF name="Tail">dPgLhUpHOE2D6SMgvsaiywAA</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="5lTww5cR5EaeQ8Ra5aepzgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">k8XxEERSAk2x9VOBYLI9vAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="+steblhbTUislnzQxsXqlgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:REF name="Model">k8XxEERSAk2x9VOBYLI9vAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="Cg3RF0tE4kq4bVzmoKILVwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">15</XPD:ATTR>
+<XPD:REF name="Model">k8XxEERSAk2x9VOBYLI9vAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadRoleNameLabel" type="EdgeLabelView" guid="CAZNzZEE00SFOGseKYhtaQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">uWMJg7CZFUeBazpGjTk2OgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailRoleNameLabel" type="EdgeLabelView" guid="HFuf0NC5NkCPZj31BGii9gAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">30</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">4iGf/zoyDUWli2N/SMv/LAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadMultiplicityLabel" type="EdgeLabelView" guid="ne2WxX48Ukat2nSzRcpPrQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">uWMJg7CZFUeBazpGjTk2OgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailMultiplicityLabel" type="EdgeLabelView" guid="Wtrxmm92bEaj2fwhoqRyJAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,523598775598299</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">4iGf/zoyDUWli2N/SMv/LAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadPropertyLabel" type="EdgeLabelView" guid="eNCFMlYN0U2WFoH7hKwJqQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-0,785398163397448</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">40</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epHead</XPD:ATTR>
+<XPD:REF name="Model">uWMJg7CZFUeBazpGjTk2OgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailPropertyLabel" type="EdgeLabelView" guid="v7L+UsTefEqBrI16tg0tbAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">0,785398163397448</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">40</XPD:ATTR>
+<XPD:ATTR name="EdgePosition" type="EdgePositionKind">epTail</XPD:ATTR>
+<XPD:REF name="Model">4iGf/zoyDUWli2N/SMv/LAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="HeadQualifierCompartment" type="UMLQualifierCompartmentView" guid="vNJtd4mGF0ihZGAK+RMVPwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">-1000</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">-1000</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">8</XPD:ATTR>
+<XPD:REF name="Model">uWMJg7CZFUeBazpGjTk2OgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="TailQualifierCompartment" type="UMLQualifierCompartmentView" guid="JG1OG0+PYUe6zvRP8jV1aAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">-1000</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">-1000</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">50</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">8</XPD:ATTR>
+<XPD:REF name="Model">4iGf/zoyDUWli2N/SMv/LAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:ATTR name="#OwnedElements" type="integer">43</XPD:ATTR>
+<XPD:OBJ name="OwnedElements[0]" type="UMLClass" guid="XEi6pcOR5U+V/IwdPT3R4gAA">
+<XPD:ATTR name="Name" type="string">Mano</XPD:ATTR>
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">wBaqbTQfBkqtDyE5HVrQXgAA</XPD:REF>
+<XPD:REF name="Views[1]">nh28c3SMOkmVoav1xaPUYQAA</XPD:REF>
+<XPD:REF name="Views[2]">p4BE7FsrxUq6FS/qSUpuYQAA</XPD:REF>
+<XPD:REF name="Views[3]">rMwbTLG5I0CcaArJSzEpYQAA</XPD:REF>
+<XPD:ATTR name="#Specializations" type="integer">2</XPD:ATTR>
+<XPD:REF name="Specializations[0]">5MnhV3jcYUO6Ex4SjB28+wAA</XPD:REF>
+<XPD:REF name="Specializations[1]">ToL2YY+kNkCVyLVIqvHEsgAA</XPD:REF>
+<XPD:ATTR name="#Operations" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="Operations[0]" type="UMLOperation" guid="Dsu+D2QGek+f5xHynxehaQAA">
+<XPD:ATTR name="Name" type="string">getHero</XPD:ATTR>
+<XPD:REF name="Owner">XEi6pcOR5U+V/IwdPT3R4gAA</XPD:REF>
+<XPD:ATTR name="#Parameters" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="Parameters[0]" type="UMLParameter" guid="UUrjx1DcHk+Fjh7UZ5PtJAAA">
+<XPD:ATTR name="DirectionKind" type="UMLParameterDirectionKind">pdkReturn</XPD:ATTR>
+<XPD:REF name="BehavioralFeature">Dsu+D2QGek+f5xHynxehaQAA</XPD:REF>
+<XPD:REF name="Type_">nRVZ/3CPn0+v5/rqvIar4AAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:ATTR name="#Associations" type="integer">6</XPD:ATTR>
+<XPD:REF name="Associations[0]">j+D5iL+oVECm50cJAIZClAAA</XPD:REF>
+<XPD:REF name="Associations[1]">EY/MtoTnoU6lTeKnal09rAAA</XPD:REF>
+<XPD:REF name="Associations[2]">GRSuyZwtdUaSrXiGChNWvQAA</XPD:REF>
+<XPD:REF name="Associations[3]">clK8CuxekUieKq+AdO33kQAA</XPD:REF>
+<XPD:REF name="Associations[4]">qu8+MbQ3Dk+Bcw4hsdaapgAA</XPD:REF>
+<XPD:REF name="Associations[5]">2F1q6Fvqf0WzJKzl8AFJxQAA</XPD:REF>
+<XPD:ATTR name="#Attributes" type="integer">7</XPD:ATTR>
+<XPD:OBJ name="Attributes[0]" type="UMLAttribute" guid="o5w2KAOe70qlf9lVjInKEwAA">
+<XPD:ATTR name="Name" type="string">data</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Date</XPD:ATTR>
+<XPD:REF name="Owner">XEi6pcOR5U+V/IwdPT3R4gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[1]" type="UMLAttribute" guid="90RdOH75KU2oxFqtgXpYDAAA">
+<XPD:ATTR name="Name" type="string">posizioneHero</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">int</XPD:ATTR>
+<XPD:REF name="Owner">XEi6pcOR5U+V/IwdPT3R4gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[2]" type="UMLAttribute" guid="CNIEpYXusk6dzw9WYDElUAAA">
+<XPD:ATTR name="Name" type="string">streets</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">List&lt;Street&gt;</XPD:ATTR>
+<XPD:REF name="Owner">XEi6pcOR5U+V/IwdPT3R4gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[3]" type="UMLAttribute" guid="NwdhmDV2m0KwsDZJB1oj3AAA">
+<XPD:ATTR name="Name" type="string">board</XPD:ATTR>
+<XPD:ATTR name="Multiplicity" type="string">5</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Carta</XPD:ATTR>
+<XPD:REF name="Owner">XEi6pcOR5U+V/IwdPT3R4gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[4]" type="UMLAttribute" guid="1XNPBjK2/0mPyYSibGf+zQAA">
+<XPD:ATTR name="Name" type="string">profitto</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">XEi6pcOR5U+V/IwdPT3R4gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[5]" type="UMLAttribute" guid="5niUJG7dYkWI7LeaxWkjHwAA">
+<XPD:ATTR name="Name" type="string">azioneHero</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">int</XPD:ATTR>
+<XPD:REF name="Owner">XEi6pcOR5U+V/IwdPT3R4gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[6]" type="UMLAttribute" guid="Uid0yVs6cUeZyT7RVYCGaAAA">
+<XPD:ATTR name="Name" type="string">posizioneHero</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">int</XPD:ATTR>
+<XPD:REF name="Owner">XEi6pcOR5U+V/IwdPT3R4gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:ATTR name="#OwnedCollaborationInstanceSets" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="OwnedCollaborationInstanceSets[0]" type="UMLCollaborationInstanceSet" guid="nnaBTN3ZgEiA1mXK+Ni6+QAA">
+<XPD:ATTR name="Name" type="string">CollaborationInstanceSet1</XPD:ATTR>
+<XPD:REF name="RepresentedClassifier">XEi6pcOR5U+V/IwdPT3R4gAA</XPD:REF>
+<XPD:ATTR name="#InteractionInstanceSets" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="InteractionInstanceSets[0]" type="UMLInteractionInstanceSet" guid="dM6F134/VUenVXDGQ/4phwAA">
+<XPD:ATTR name="Name" type="string">InteractionInstanceSet1</XPD:ATTR>
+<XPD:REF name="Context">nnaBTN3ZgEiA1mXK+Ni6+QAA</XPD:REF>
+<XPD:ATTR name="#OwnedDiagrams" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="OwnedDiagrams[0]" type="UMLSequenceDiagram" guid="92lEEemZ7kOwCszK2iAQ7QAA">
+<XPD:ATTR name="Name" type="string">SequenceDiagram1</XPD:ATTR>
+<XPD:REF name="DiagramOwner">dM6F134/VUenVXDGQ/4phwAA</XPD:REF>
+<XPD:OBJ name="DiagramView" type="UMLSequenceDiagramView" guid="V0Vb7Jwr1EiAX1eN3oW/YwAA">
+<XPD:REF name="Diagram">92lEEemZ7kOwCszK2iAQ7QAA</XPD:REF>
+<XPD:ATTR name="#OwnedViews" type="integer">5</XPD:ATTR>
+<XPD:OBJ name="OwnedViews[0]" type="UMLSeqObjectView" guid="KHDYnh6AL0K2Aeehy5wrdwAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">144</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">72</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">92</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">350</XPD:ATTR>
+<XPD:REF name="Model">vgd/IGJkC02amjcLZIFpmgAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="uj0wIUkhrUupfqk2jAqnbwAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="1Fj6n+mi+0SRVBgUP8XmpAAA">
+<XPD:ATTR name="FontStyle" type="integer">4</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Utente</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="260ttSxY20q5nshV0WSrowAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="IQoPxRlIEEmt4paKNo4ONQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="LifeLine" type="UMLLifeLineView" guid="3UXYKD9iFk+I7DZ3JGPL+QAA">
+<XPD:REF name="Model">vgd/IGJkC02amjcLZIFpmgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[1]" type="UMLSeqObjectView" guid="sy9gTjWwLECclZW+GDjGkQAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">292</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">72</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">76</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">350</XPD:ATTR>
+<XPD:REF name="Model">6dVZvUnxiUOFUQATSP3UNAAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="IhQikBGEzEKirGljyQSwJAAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="dMUoh0Y6jkeiHJkws5EY/QAA">
+<XPD:ATTR name="FontStyle" type="integer">4</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">GUI principale</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="dpDfhXohv0etKkP6sNXa8gAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="X07+HpoEkkSj+uLfZajWLgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="LifeLine" type="UMLLifeLineView" guid="fS3wM8TbW0CQnVCSuHPRNQAA">
+<XPD:REF name="Model">6dVZvUnxiUOFUQATSP3UNAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[2]" type="UMLSeqObjectView" guid="mGEDkl7Tvk2+r20QUh1PXQAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">448</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">68</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">96</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">350</XPD:ATTR>
+<XPD:REF name="Model">AlXmveNOg02SXDXrGfH15AAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="pQGoS4RQQ0y5855OlJ8dnAAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="Yrga5yWYgEKJdhZLYO3kUQAA">
+<XPD:ATTR name="FontStyle" type="integer">4</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Gestione Mani</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="JyntvzVCek2/8aS9zL/3DAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="6EdZT0UxvEqymfyWwdF0qgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="LifeLine" type="UMLLifeLineView" guid="NU+HgMKVE0Ol16++lSCDNAAA">
+<XPD:REF name="Model">AlXmveNOg02SXDXrGfH15AAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[3]" type="UMLSeqStimulusView" guid="qiW/JaTqUEykzPpfsMfcUgAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="LineStyle" type="LineStyleKind">lsRectilinear</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">190,152;323,152</XPD:ATTR>
+<XPD:REF name="Model">hJljQUyN5EqM2ctBkLBPxQAA</XPD:REF>
+<XPD:REF name="Head">fS3wM8TbW0CQnVCSuHPRNQAA</XPD:REF>
+<XPD:REF name="Tail">3UXYKD9iFk+I7DZ3JGPL+QAA</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="xbjIFCP6GUauA6sfHZpbBwAA">
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">10</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">1 : apriFileChooser()</XPD:ATTR>
+<XPD:REF name="Model">hJljQUyN5EqM2ctBkLBPxQAA</XPD:REF>
+<XPD:REF name="HostEdge">qiW/JaTqUEykzPpfsMfcUgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="TmdFoxfa1USV0ZjPHJSnxQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:REF name="Model">hJljQUyN5EqM2ctBkLBPxQAA</XPD:REF>
+<XPD:REF name="HostEdge">qiW/JaTqUEykzPpfsMfcUgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="ID9NFwUUQUCrD3QkdYvBywAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">10</XPD:ATTR>
+<XPD:REF name="Model">hJljQUyN5EqM2ctBkLBPxQAA</XPD:REF>
+<XPD:REF name="HostEdge">qiW/JaTqUEykzPpfsMfcUgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Activation" type="UMLActivationView" guid="NjixPfy8BUeMs/JXq3iJrAAA">
+<XPD:ATTR name="Left" type="integer">323</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">152</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">14</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">29</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[4]" type="UMLSeqStimulusView" guid="0ckDCNIwlkKT54sZ+UQ79wAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="LineStyle" type="LineStyleKind">lsRectilinear</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">330,180;489,180</XPD:ATTR>
+<XPD:REF name="Model">snCnFnszR0ilPQJpPjAZuQAA</XPD:REF>
+<XPD:REF name="Head">NU+HgMKVE0Ol16++lSCDNAAA</XPD:REF>
+<XPD:REF name="Tail">fS3wM8TbW0CQnVCSuHPRNQAA</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="DtJsMm38CkCr2pb0qEzzLwAA">
+<XPD:ATTR name="Alpha" type="real">-4,64108157266954</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">14,0356688476182</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">2 : Mano()</XPD:ATTR>
+<XPD:REF name="Model">snCnFnszR0ilPQJpPjAZuQAA</XPD:REF>
+<XPD:REF name="HostEdge">0ckDCNIwlkKT54sZ+UQ79wAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="T9Nbil1xmEeIjRKWwcHlOAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:REF name="Model">snCnFnszR0ilPQJpPjAZuQAA</XPD:REF>
+<XPD:REF name="HostEdge">0ckDCNIwlkKT54sZ+UQ79wAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="ZDZHCjclsUiOqVEyTaJ0DwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">10</XPD:ATTR>
+<XPD:REF name="Model">snCnFnszR0ilPQJpPjAZuQAA</XPD:REF>
+<XPD:REF name="HostEdge">0ckDCNIwlkKT54sZ+UQ79wAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Activation" type="UMLActivationView" guid="qOMGTPLf7EeU7hRoZTrpoAAA">
+<XPD:ATTR name="Left" type="integer">489</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">180</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">14</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">29</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:ATTR name="#ParticipatingStimuli" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="ParticipatingStimuli[0]" type="UMLStimulus" guid="hJljQUyN5EqM2ctBkLBPxQAA">
+<XPD:ATTR name="Name" type="string">apriFileChooser</XPD:ATTR>
+<XPD:REF name="Sender">vgd/IGJkC02amjcLZIFpmgAA</XPD:REF>
+<XPD:REF name="Receiver">6dVZvUnxiUOFUQATSP3UNAAA</XPD:REF>
+<XPD:OBJ name="Action" type="UMLCallAction" guid="Ywflimy3kUeE7fKNOFVPSgAA">
+<XPD:REF name="Stimulus">hJljQUyN5EqM2ctBkLBPxQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:REF name="InteractionInstanceSet">dM6F134/VUenVXDGQ/4phwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">qiW/JaTqUEykzPpfsMfcUgAA</XPD:REF>
+<XPD:REF name="Views[1]">xbjIFCP6GUauA6sfHZpbBwAA</XPD:REF>
+<XPD:REF name="Views[2]">TmdFoxfa1USV0ZjPHJSnxQAA</XPD:REF>
+<XPD:REF name="Views[3]">ID9NFwUUQUCrD3QkdYvBywAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="ParticipatingStimuli[1]" type="UMLStimulus" guid="snCnFnszR0ilPQJpPjAZuQAA">
+<XPD:ATTR name="Name" type="string">Mano</XPD:ATTR>
+<XPD:ATTR name="Arguments" type="string">bomber</XPD:ATTR>
+<XPD:REF name="Sender">6dVZvUnxiUOFUQATSP3UNAAA</XPD:REF>
+<XPD:REF name="Receiver">AlXmveNOg02SXDXrGfH15AAA</XPD:REF>
+<XPD:OBJ name="Action" type="UMLCallAction" guid="+0A0+KvtzUW3+QJq1+iHSgAA">
+<XPD:REF name="Stimulus">snCnFnszR0ilPQJpPjAZuQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:REF name="InteractionInstanceSet">dM6F134/VUenVXDGQ/4phwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">0ckDCNIwlkKT54sZ+UQ79wAA</XPD:REF>
+<XPD:REF name="Views[1]">DtJsMm38CkCr2pb0qEzzLwAA</XPD:REF>
+<XPD:REF name="Views[2]">T9Nbil1xmEeIjRKWwcHlOAAA</XPD:REF>
+<XPD:REF name="Views[3]">ZDZHCjclsUiOqVEyTaJ0DwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:ATTR name="#ParticipatingInstances" type="integer">3</XPD:ATTR>
+<XPD:OBJ name="ParticipatingInstances[0]" type="UMLObject" guid="vgd/IGJkC02amjcLZIFpmgAA">
+<XPD:ATTR name="Name" type="string">Utente</XPD:ATTR>
+<XPD:REF name="CollaborationInstanceSet">nnaBTN3ZgEiA1mXK+Ni6+QAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">2</XPD:ATTR>
+<XPD:REF name="Views[0]">KHDYnh6AL0K2Aeehy5wrdwAA</XPD:REF>
+<XPD:REF name="Views[1]">3UXYKD9iFk+I7DZ3JGPL+QAA</XPD:REF>
+<XPD:ATTR name="#SendingStimuli" type="integer">1</XPD:ATTR>
+<XPD:REF name="SendingStimuli[0]">hJljQUyN5EqM2ctBkLBPxQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="ParticipatingInstances[1]" type="UMLObject" guid="6dVZvUnxiUOFUQATSP3UNAAA">
+<XPD:ATTR name="Name" type="string">GUI principale</XPD:ATTR>
+<XPD:REF name="CollaborationInstanceSet">nnaBTN3ZgEiA1mXK+Ni6+QAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">2</XPD:ATTR>
+<XPD:REF name="Views[0]">sy9gTjWwLECclZW+GDjGkQAA</XPD:REF>
+<XPD:REF name="Views[1]">fS3wM8TbW0CQnVCSuHPRNQAA</XPD:REF>
+<XPD:ATTR name="#SendingStimuli" type="integer">1</XPD:ATTR>
+<XPD:REF name="SendingStimuli[0]">snCnFnszR0ilPQJpPjAZuQAA</XPD:REF>
+<XPD:ATTR name="#ReceivingStimuli" type="integer">1</XPD:ATTR>
+<XPD:REF name="ReceivingStimuli[0]">hJljQUyN5EqM2ctBkLBPxQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="ParticipatingInstances[2]" type="UMLObject" guid="AlXmveNOg02SXDXrGfH15AAA">
+<XPD:ATTR name="Name" type="string">Gestione Mani</XPD:ATTR>
+<XPD:REF name="CollaborationInstanceSet">nnaBTN3ZgEiA1mXK+Ni6+QAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">2</XPD:ATTR>
+<XPD:REF name="Views[0]">mGEDkl7Tvk2+r20QUh1PXQAA</XPD:REF>
+<XPD:REF name="Views[1]">NU+HgMKVE0Ol16++lSCDNAAA</XPD:REF>
+<XPD:ATTR name="#ReceivingStimuli" type="integer">1</XPD:ATTR>
+<XPD:REF name="ReceivingStimuli[0]">snCnFnszR0ilPQJpPjAZuQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedCollaborationInstanceSets[1]" type="UMLCollaborationInstanceSet" guid="KfujBVmayUG+WFlm6ROnfwAA">
+<XPD:ATTR name="Name" type="string">CollaborationInstanceSet2</XPD:ATTR>
+<XPD:REF name="RepresentedClassifier">XEi6pcOR5U+V/IwdPT3R4gAA</XPD:REF>
+<XPD:ATTR name="#InteractionInstanceSets" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="InteractionInstanceSets[0]" type="UMLInteractionInstanceSet" guid="q20lfVzsj0q7Z2tqxRX9LAAA">
+<XPD:ATTR name="Name" type="string">InteractionInstanceSet1</XPD:ATTR>
+<XPD:REF name="Context">KfujBVmayUG+WFlm6ROnfwAA</XPD:REF>
+<XPD:ATTR name="#OwnedDiagrams" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="OwnedDiagrams[0]" type="UMLSequenceDiagram" guid="DZIwCS94+UO5OlKpwinn2wAA">
+<XPD:ATTR name="Name" type="string">SequenceDiagram1</XPD:ATTR>
+<XPD:REF name="DiagramOwner">q20lfVzsj0q7Z2tqxRX9LAAA</XPD:REF>
+<XPD:OBJ name="DiagramView" type="UMLSequenceDiagramView" guid="LqrE/1wOMU2xfstK08rLdAAA">
+<XPD:REF name="Diagram">DZIwCS94+UO5OlKpwinn2wAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[1]" type="UMLClass" guid="j0mhtGf37UmBfgltICzpZwAA">
+<XPD:ATTR name="Name" type="string">Azione</XPD:ATTR>
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">qGj492c9r0eyFpNFdkZTrAAA</XPD:REF>
+<XPD:REF name="Views[1]">BbvXO+zkZUmu70IJOdlHGQAA</XPD:REF>
+<XPD:REF name="Views[2]">zEL0WIJOeE6gKkDZPArabQAA</XPD:REF>
+<XPD:REF name="Views[3]">NDHQ/g9l3ka0A5oiRKq4EwAA</XPD:REF>
+<XPD:ATTR name="#Associations" type="integer">3</XPD:ATTR>
+<XPD:REF name="Associations[0]">R001xP2Mv0m/NilHNgLzIQAA</XPD:REF>
+<XPD:REF name="Associations[1]">xcl6W5ruAU6WpoQvSw46fwAA</XPD:REF>
+<XPD:REF name="Associations[2]">OR4iXf2JFUWMHSz/Yv1F+QAA</XPD:REF>
+<XPD:ATTR name="#Attributes" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Attributes[0]" type="UMLAttribute" guid="Ev6hrsonaU+uyWuMIw9uRQAA">
+<XPD:ATTR name="Name" type="string">importoPuntata</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">j0mhtGf37UmBfgltICzpZwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[1]" type="UMLAttribute" guid="bjGSitgcbEyVGjR87jm9kQAA">
+<XPD:ATTR name="Name" type="string">tipoAzione</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">TipoAzione</XPD:ATTR>
+<XPD:REF name="Owner">j0mhtGf37UmBfgltICzpZwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:ATTR name="#OwnedCollaborations" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="OwnedCollaborations[0]" type="UMLCollaboration" guid="blKPXmICjkqkC6duA4NpXgAA">
+<XPD:ATTR name="Name" type="string">Collaboration1</XPD:ATTR>
+<XPD:REF name="RepresentedClassifier">j0mhtGf37UmBfgltICzpZwAA</XPD:REF>
+<XPD:ATTR name="#OwnedElements" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="OwnedElements[0]" type="UMLClassifierRole" guid="di7zHSVAA0GYwnF/S24ZxAAA">
+<XPD:ATTR name="Name" type="string">ClassifierRole1</XPD:ATTR>
+<XPD:REF name="Namespace">blKPXmICjkqkC6duA4NpXgAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">2</XPD:ATTR>
+<XPD:REF name="Views[0]">TxpU8BLehEGaQSyA0Q0svwAA</XPD:REF>
+<XPD:REF name="Views[1]">9rqmOr1FKEa8FQK35ypWzwAA</XPD:REF>
+<XPD:ATTR name="#SenderClientMessages" type="integer">1</XPD:ATTR>
+<XPD:REF name="SenderClientMessages[0]">okGDOaOWbE24hqF7+vnn3gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[1]" type="UMLClassifierRole" guid="xwt2Q/ZIa02RLF+ARjFPVgAA">
+<XPD:ATTR name="Name" type="string">ClassifierRole2</XPD:ATTR>
+<XPD:REF name="Namespace">blKPXmICjkqkC6duA4NpXgAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">2</XPD:ATTR>
+<XPD:REF name="Views[0]">by2ImDRscEOXp7GlYc6X5QAA</XPD:REF>
+<XPD:REF name="Views[1]">fSNmWz4XpkeKNBENoa5R0wAA</XPD:REF>
+<XPD:ATTR name="#ReceiverClientMessages" type="integer">1</XPD:ATTR>
+<XPD:REF name="ReceiverClientMessages[0]">okGDOaOWbE24hqF7+vnn3gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:ATTR name="#Interactions" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="Interactions[0]" type="UMLInteraction" guid="DFVgqhwwz0i1GXOLeGRJswAA">
+<XPD:ATTR name="Name" type="string">Interaction1</XPD:ATTR>
+<XPD:REF name="Context">blKPXmICjkqkC6duA4NpXgAA</XPD:REF>
+<XPD:ATTR name="#OwnedDiagrams" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="OwnedDiagrams[0]" type="UMLSequenceRoleDiagram" guid="8COpTitc2kiq5j7qJ0QNdwAA">
+<XPD:ATTR name="Name" type="string">SequenceRoleDiagram1</XPD:ATTR>
+<XPD:REF name="DiagramOwner">DFVgqhwwz0i1GXOLeGRJswAA</XPD:REF>
+<XPD:OBJ name="DiagramView" type="UMLSequenceRoleDiagramView" guid="BwgKIigmqUK7xQn3DL3vUgAA">
+<XPD:REF name="Diagram">8COpTitc2kiq5j7qJ0QNdwAA</XPD:REF>
+<XPD:ATTR name="#OwnedViews" type="integer">3</XPD:ATTR>
+<XPD:OBJ name="OwnedViews[0]" type="UMLSeqClassifierRoleView" guid="TxpU8BLehEGaQSyA0Q0svwAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">340</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">112</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">99</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">350</XPD:ATTR>
+<XPD:REF name="Model">di7zHSVAA0GYwnF/S24ZxAAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="VblMSyGaBkymLa4VYITUkgAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="LxzhMnl/x0GjdGqNG7EwRgAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">/ClassifierRole1</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="P609I+yqhEGKvLmwBGsZIgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="AD6fOs9bsU2qRmk1tAtpKgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="LifeLine" type="UMLLifeLineView" guid="9rqmOr1FKEa8FQK35ypWzwAA">
+<XPD:REF name="Model">di7zHSVAA0GYwnF/S24ZxAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[1]" type="UMLSeqClassifierRoleView" guid="by2ImDRscEOXp7GlYc6X5QAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">556</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">120</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">99</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">350</XPD:ATTR>
+<XPD:REF name="Model">xwt2Q/ZIa02RLF+ARjFPVgAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="/U8466g6kEKxzYSYMLtK/AAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="+faJUCGllUiQ3xQ9rNhaywAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">/ClassifierRole2</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="B3nK/0IA3ECOTGGJHzX8vwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="tXRzj4yX/UWVEqjNRUYfJgAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="LifeLine" type="UMLLifeLineView" guid="fSNmWz4XpkeKNBENoa5R0wAA">
+<XPD:REF name="Model">xwt2Q/ZIa02RLF+ARjFPVgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedViews[2]" type="UMLSeqMessageView" guid="6eO9rtefQkaSE17YfKAs+AAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="LineStyle" type="LineStyleKind">lsRectilinear</XPD:ATTR>
+<XPD:ATTR name="Points" type="Points">389,200;598,200</XPD:ATTR>
+<XPD:REF name="Model">okGDOaOWbE24hqF7+vnn3gAA</XPD:REF>
+<XPD:REF name="Head">fSNmWz4XpkeKNBENoa5R0wAA</XPD:REF>
+<XPD:REF name="Tail">9rqmOr1FKEa8FQK35ypWzwAA</XPD:REF>
+<XPD:OBJ name="NameLabel" type="EdgeLabelView" guid="GHeO3TkrsEKU1vaLUXnsNQAA">
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">10</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">1</XPD:ATTR>
+<XPD:REF name="Model">okGDOaOWbE24hqF7+vnn3gAA</XPD:REF>
+<XPD:REF name="HostEdge">6eO9rtefQkaSE17YfKAs+AAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="EdgeLabelView" guid="kSVtBoqOfU6zOUpObZrFoAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">25</XPD:ATTR>
+<XPD:REF name="Model">okGDOaOWbE24hqF7+vnn3gAA</XPD:REF>
+<XPD:REF name="HostEdge">6eO9rtefQkaSE17YfKAs+AAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="EdgeLabelView" guid="/Ao8Z2EFOEqHbzoEQ6rxZQAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:ATTR name="Alpha" type="real">-1,5707963267949</XPD:ATTR>
+<XPD:ATTR name="Distance" type="real">10</XPD:ATTR>
+<XPD:REF name="Model">okGDOaOWbE24hqF7+vnn3gAA</XPD:REF>
+<XPD:REF name="HostEdge">6eO9rtefQkaSE17YfKAs+AAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Activation" type="UMLActivationView" guid="4I2RmlZraE601Kp+v6HHFAAA">
+<XPD:ATTR name="Left" type="integer">598</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">200</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">14</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">29</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:ATTR name="#Messages" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="Messages[0]" type="UMLMessage" guid="okGDOaOWbE24hqF7+vnn3gAA">
+<XPD:REF name="Interaction">DFVgqhwwz0i1GXOLeGRJswAA</XPD:REF>
+<XPD:REF name="Sender">di7zHSVAA0GYwnF/S24ZxAAA</XPD:REF>
+<XPD:REF name="Receiver">xwt2Q/ZIa02RLF+ARjFPVgAA</XPD:REF>
+<XPD:OBJ name="Action" type="UMLCallAction" guid="boJpop6tTUKnNKn8r4TnFgAA">
+<XPD:REF name="Message">okGDOaOWbE24hqF7+vnn3gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">6eO9rtefQkaSE17YfKAs+AAA</XPD:REF>
+<XPD:REF name="Views[1]">GHeO3TkrsEKU1vaLUXnsNQAA</XPD:REF>
+<XPD:REF name="Views[2]">kSVtBoqOfU6zOUpObZrFoAAA</XPD:REF>
+<XPD:REF name="Views[3]">/Ao8Z2EFOEqHbzoEQ6rxZQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[2]" type="UMLClass" guid="eP1m/AywFUKAzYB1kTckZwAA">
+<XPD:ATTR name="Name" type="string">Carta</XPD:ATTR>
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">37Gk5lN7yES2UV+LJoOnPwAA</XPD:REF>
+<XPD:REF name="Views[1]">XZSUCj6i3EWnI0Kd2kdrsQAA</XPD:REF>
+<XPD:REF name="Views[2]">xV/GXRbO6UyuXiWbKR/qcAAA</XPD:REF>
+<XPD:REF name="Views[3]">qmImlyfK9UeifPeyfn+p7wAA</XPD:REF>
+<XPD:ATTR name="#TypedFeatures" type="integer">1</XPD:ATTR>
+<XPD:REF name="TypedFeatures[0]">VqSA8QlJKECiTw69ywJD0QAA</XPD:REF>
+<XPD:ATTR name="#Associations" type="integer">4</XPD:ATTR>
+<XPD:REF name="Associations[0]">QWPAhrwWvEWjRi2G4znMSAAA</XPD:REF>
+<XPD:REF name="Associations[1]">XEQfeEL1/k2jB/HaUNT5DgAA</XPD:REF>
+<XPD:REF name="Associations[2]">OTWiJ2bYqUyUg5cQKmYq9QAA</XPD:REF>
+<XPD:REF name="Associations[3]">8FPmznDAC0O4q08T/jRR1gAA</XPD:REF>
+<XPD:ATTR name="#Attributes" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Attributes[0]" type="UMLAttribute" guid="x96HRSjSwUOZ8mCixyHcpQAA">
+<XPD:ATTR name="Name" type="string">valore</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Valore</XPD:ATTR>
+<XPD:REF name="Type_">7qV6I79liUirIlS4UWmkUwAA</XPD:REF>
+<XPD:REF name="Owner">eP1m/AywFUKAzYB1kTckZwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[1]" type="UMLAttribute" guid="GbqGH1tIsEioKrc9pUtomwAA">
+<XPD:ATTR name="Name" type="string">seme</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Seme</XPD:ATTR>
+<XPD:REF name="Type_">T50CVPlma0GQp1RTcXN0tQAA</XPD:REF>
+<XPD:REF name="Owner">eP1m/AywFUKAzYB1kTckZwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[3]" type="UMLAssociation" guid="o7Hus/QadE+/LT/JmIrTtwAA">
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">4rKKQtNue02qYNdz5aSkUwAA</XPD:REF>
+<XPD:REF name="Views[1]">k+Psxchz8Uux5qWzog4D7gAA</XPD:REF>
+<XPD:REF name="Views[2]">lVWOJrt70kW655LhlsUudQAA</XPD:REF>
+<XPD:REF name="Views[3]">+zgoOZFlmEyX//C+1t2IGwAA</XPD:REF>
+<XPD:ATTR name="#Connections" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Connections[0]" type="UMLAssociationEnd" guid="QWPAhrwWvEWjRi2G4znMSAAA">
+<XPD:REF name="Association">o7Hus/QadE+/LT/JmIrTtwAA</XPD:REF>
+<XPD:REF name="Participant">eP1m/AywFUKAzYB1kTckZwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">cc/p80UkxESVSPpT/OfgigAA</XPD:REF>
+<XPD:REF name="Views[1]">Q9M8fzOLW0OdQ4qo3NfbkgAA</XPD:REF>
+<XPD:REF name="Views[2]">m41zKTBf20ODHt7JTB5GcAAA</XPD:REF>
+<XPD:REF name="Views[3]">2Hns6w6gKE+htP9YlS24fwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Connections[1]" type="UMLAssociationEnd" guid="j+D5iL+oVECm50cJAIZClAAA">
+<XPD:ATTR name="Aggregation" type="UMLAggregationKind">akAggregate</XPD:ATTR>
+<XPD:REF name="Association">o7Hus/QadE+/LT/JmIrTtwAA</XPD:REF>
+<XPD:REF name="Participant">XEi6pcOR5U+V/IwdPT3R4gAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">5Ps/A6nnE0ysMw0nIDkYdQAA</XPD:REF>
+<XPD:REF name="Views[1]">WhyZ1kISgUeeEg4+c4fwXAAA</XPD:REF>
+<XPD:REF name="Views[2]">Elxa0wkQ9UW/XftqII9PewAA</XPD:REF>
+<XPD:REF name="Views[3]">1gVmSGJXNU6OLa30cEGHVQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[4]" type="UMLClass" guid="7qV6I79liUirIlS4UWmkUwAA">
+<XPD:ATTR name="Name" type="string">Valore</XPD:ATTR>
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#TypedFeatures" type="integer">1</XPD:ATTR>
+<XPD:REF name="TypedFeatures[0]">x96HRSjSwUOZ8mCixyHcpQAA</XPD:REF>
+<XPD:ATTR name="#Associations" type="integer">1</XPD:ATTR>
+<XPD:REF name="Associations[0]">L95HSyEN/U2UznZnjwyMQQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[5]" type="UMLClass" guid="T50CVPlma0GQp1RTcXN0tQAA">
+<XPD:ATTR name="Name" type="string">Seme</XPD:ATTR>
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#TypedFeatures" type="integer">1</XPD:ATTR>
+<XPD:REF name="TypedFeatures[0]">GbqGH1tIsEioKrc9pUtomwAA</XPD:REF>
+<XPD:ATTR name="#Associations" type="integer">1</XPD:ATTR>
+<XPD:REF name="Associations[0]">uMQ9D8hMAUaGjO9l/knU0AAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[6]" type="UMLAssociation" guid="aK8HRUQGB0aybqPpEOfLzgAA">
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Connections" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Connections[0]" type="UMLAssociationEnd" guid="uMQ9D8hMAUaGjO9l/knU0AAA">
+<XPD:REF name="Association">aK8HRUQGB0aybqPpEOfLzgAA</XPD:REF>
+<XPD:REF name="Participant">T50CVPlma0GQp1RTcXN0tQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Connections[1]" type="UMLAssociationEnd" guid="XEQfeEL1/k2jB/HaUNT5DgAA">
+<XPD:ATTR name="Aggregation" type="UMLAggregationKind">akAggregate</XPD:ATTR>
+<XPD:REF name="Association">aK8HRUQGB0aybqPpEOfLzgAA</XPD:REF>
+<XPD:REF name="Participant">eP1m/AywFUKAzYB1kTckZwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[7]" type="UMLAssociation" guid="39vFK8Dk5EuRDEoOPPad3gAA">
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Connections" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Connections[0]" type="UMLAssociationEnd" guid="L95HSyEN/U2UznZnjwyMQQAA">
+<XPD:REF name="Association">39vFK8Dk5EuRDEoOPPad3gAA</XPD:REF>
+<XPD:REF name="Participant">7qV6I79liUirIlS4UWmkUwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Connections[1]" type="UMLAssociationEnd" guid="OTWiJ2bYqUyUg5cQKmYq9QAA">
+<XPD:ATTR name="Aggregation" type="UMLAggregationKind">akAggregate</XPD:ATTR>
+<XPD:REF name="Association">39vFK8Dk5EuRDEoOPPad3gAA</XPD:REF>
+<XPD:REF name="Participant">eP1m/AywFUKAzYB1kTckZwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[8]" type="UMLAssociation" guid="hWAxZMb9h0KYDDJmrStd5wAA">
+<XPD:ATTR name="Name" type="string">si svolge</XPD:ATTR>
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Connections" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Connections[0]" type="UMLAssociationEnd" guid="R001xP2Mv0m/NilHNgLzIQAA">
+<XPD:REF name="Association">hWAxZMb9h0KYDDJmrStd5wAA</XPD:REF>
+<XPD:REF name="Participant">j0mhtGf37UmBfgltICzpZwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Connections[1]" type="UMLAssociationEnd" guid="EY/MtoTnoU6lTeKnal09rAAA">
+<XPD:ATTR name="Aggregation" type="UMLAggregationKind">akAggregate</XPD:ATTR>
+<XPD:REF name="Association">hWAxZMb9h0KYDDJmrStd5wAA</XPD:REF>
+<XPD:REF name="Participant">XEi6pcOR5U+V/IwdPT3R4gAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[9]" type="UMLClass" guid="VhzVcroN+EaooiJnKns7KAAA">
+<XPD:ATTR name="Name" type="string">TipoAzione</XPD:ATTR>
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Associations" type="integer">1</XPD:ATTR>
+<XPD:REF name="Associations[0]">5f3FXC78OU2PzZwqgzVB/gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[10]" type="UMLAssociation" guid="DHWgG3aUD0yZgklYqdcwbwAA">
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Connections" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Connections[0]" type="UMLAssociationEnd" guid="5f3FXC78OU2PzZwqgzVB/gAA">
+<XPD:REF name="Association">DHWgG3aUD0yZgklYqdcwbwAA</XPD:REF>
+<XPD:REF name="Participant">VhzVcroN+EaooiJnKns7KAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Connections[1]" type="UMLAssociationEnd" guid="xcl6W5ruAU6WpoQvSw46fwAA">
+<XPD:ATTR name="Aggregation" type="UMLAggregationKind">akAggregate</XPD:ATTR>
+<XPD:REF name="Association">DHWgG3aUD0yZgklYqdcwbwAA</XPD:REF>
+<XPD:REF name="Participant">j0mhtGf37UmBfgltICzpZwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[11]" type="UMLClass" guid="nRVZ/3CPn0+v5/rqvIar4AAA">
+<XPD:ATTR name="Name" type="string">Giocatore</XPD:ATTR>
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">YLS3agMRnEK1tqXpol2hIgAA</XPD:REF>
+<XPD:REF name="Views[1]">52OvEGJBZEus+h8xRFDKeQAA</XPD:REF>
+<XPD:REF name="Views[2]">zJ6l19CRykeM6pNcxR3P7gAA</XPD:REF>
+<XPD:REF name="Views[3]">dnazszsb5kebzdp68EyeigAA</XPD:REF>
+<XPD:ATTR name="#TypedFeatures" type="integer">1</XPD:ATTR>
+<XPD:REF name="TypedFeatures[0]">3mMn1/X330G8QMuBJZ5g7QAA</XPD:REF>
+<XPD:ATTR name="#TypedParameters" type="integer">1</XPD:ATTR>
+<XPD:REF name="TypedParameters[0]">UUrjx1DcHk+Fjh7UZ5PtJAAA</XPD:REF>
+<XPD:ATTR name="#Associations" type="integer">3</XPD:ATTR>
+<XPD:REF name="Associations[0]">GAJocktdLEyiKCEdALLtAAAA</XPD:REF>
+<XPD:REF name="Associations[1]">xpnbS7V430+0Itm0+BlFGwAA</XPD:REF>
+<XPD:REF name="Associations[2]">27vAqkxD2Uuen+u+HWFF3gAA</XPD:REF>
+<XPD:ATTR name="#Attributes" type="integer">4</XPD:ATTR>
+<XPD:OBJ name="Attributes[0]" type="UMLAttribute" guid="OgxDvBSxskGJeqKp1NbvaQAA">
+<XPD:ATTR name="Name" type="string">nome</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">string</XPD:ATTR>
+<XPD:REF name="Owner">nRVZ/3CPn0+v5/rqvIar4AAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[1]" type="UMLAttribute" guid="kefdx4a7S0m9rUlpw7sNYgAA">
+<XPD:ATTR name="Name" type="string">chips</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">nRVZ/3CPn0+v5/rqvIar4AAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[2]" type="UMLAttribute" guid="VqSA8QlJKECiTw69ywJD0QAA">
+<XPD:ATTR name="Name" type="string">carte</XPD:ATTR>
+<XPD:ATTR name="Multiplicity" type="string">2</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Carta</XPD:ATTR>
+<XPD:REF name="Type_">eP1m/AywFUKAzYB1kTckZwAA</XPD:REF>
+<XPD:REF name="Owner">nRVZ/3CPn0+v5/rqvIar4AAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[3]" type="UMLAttribute" guid="Ou2E98JQSESI6OwtGigebwAA">
+<XPD:ATTR name="Name" type="string">vincitore</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">boolean</XPD:ATTR>
+<XPD:REF name="Owner">nRVZ/3CPn0+v5/rqvIar4AAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[12]" type="UMLAssociation" guid="EqM9pPXBcE2d781giQ032QAA">
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">lgMQuOPppE6NMbwEzar0egAA</XPD:REF>
+<XPD:REF name="Views[1]">2dP8e9XRQUG8ZpNBjK59LAAA</XPD:REF>
+<XPD:REF name="Views[2]">3zOpGbqa4kmnJR+kbJrPvQAA</XPD:REF>
+<XPD:REF name="Views[3]">4BukvMXedUKxuLBq+Do1xwAA</XPD:REF>
+<XPD:ATTR name="#Connections" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Connections[0]" type="UMLAssociationEnd" guid="GAJocktdLEyiKCEdALLtAAAA">
+<XPD:REF name="Association">EqM9pPXBcE2d781giQ032QAA</XPD:REF>
+<XPD:REF name="Participant">nRVZ/3CPn0+v5/rqvIar4AAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">ikoaroCm10Wcpb90dIc+vAAA</XPD:REF>
+<XPD:REF name="Views[1]">uDO1+2JOIE6BmumvB5qOwQAA</XPD:REF>
+<XPD:REF name="Views[2]">ZovZmQ7QNU6pFCV6X4Y7XwAA</XPD:REF>
+<XPD:REF name="Views[3]">RvKQw2Ni2UOa4Y0j0N3h9AAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Connections[1]" type="UMLAssociationEnd" guid="GRSuyZwtdUaSrXiGChNWvQAA">
+<XPD:ATTR name="Aggregation" type="UMLAggregationKind">akAggregate</XPD:ATTR>
+<XPD:REF name="Association">EqM9pPXBcE2d781giQ032QAA</XPD:REF>
+<XPD:REF name="Participant">XEi6pcOR5U+V/IwdPT3R4gAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">6aEqCFo9D0S5E2E/Yxsy0AAA</XPD:REF>
+<XPD:REF name="Views[1]">wn9INlVYwESnJi3WRkk6qgAA</XPD:REF>
+<XPD:REF name="Views[2]">Yl4DReStDUidfg8NTxZqTAAA</XPD:REF>
+<XPD:REF name="Views[3]">1PvVme0v+EObq5pdIIAIhQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[13]" type="UMLAssociation" guid="am04xBjSJke4oo/C/TpseQAA">
+<XPD:ATTR name="Name" type="string">possiede</XPD:ATTR>
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">gAtVLrv840KsnXF0SL1l0AAA</XPD:REF>
+<XPD:REF name="Views[1]">1t9Y+HsCN0GXSih4KAfVKAAA</XPD:REF>
+<XPD:REF name="Views[2]">YWBoQ1wARkGDq43feV6jhQAA</XPD:REF>
+<XPD:REF name="Views[3]">CmgG8HhKHEOqZZsdso9NmwAA</XPD:REF>
+<XPD:ATTR name="#Connections" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Connections[0]" type="UMLAssociationEnd" guid="8FPmznDAC0O4q08T/jRR1gAA">
+<XPD:ATTR name="Multiplicity" type="string">2</XPD:ATTR>
+<XPD:REF name="Association">am04xBjSJke4oo/C/TpseQAA</XPD:REF>
+<XPD:REF name="Participant">eP1m/AywFUKAzYB1kTckZwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">EMVlsdD73U6HLdDCAN+0LAAA</XPD:REF>
+<XPD:REF name="Views[1]">buh5bJhNBUyLz/ZqWGDc9gAA</XPD:REF>
+<XPD:REF name="Views[2]">92ALW2jOv0iCcun/8K7OiAAA</XPD:REF>
+<XPD:REF name="Views[3]">IIvqmMQs1Eax7dP9u4PGcAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Connections[1]" type="UMLAssociationEnd" guid="xpnbS7V430+0Itm0+BlFGwAA">
+<XPD:ATTR name="Aggregation" type="UMLAggregationKind">akAggregate</XPD:ATTR>
+<XPD:ATTR name="Multiplicity" type="string">1</XPD:ATTR>
+<XPD:REF name="Association">am04xBjSJke4oo/C/TpseQAA</XPD:REF>
+<XPD:REF name="Participant">nRVZ/3CPn0+v5/rqvIar4AAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">Do4plfMWuk+62i7uuqYVlAAA</XPD:REF>
+<XPD:REF name="Views[1]">o1wWtR5sRkynGNcO40Nv6QAA</XPD:REF>
+<XPD:REF name="Views[2]">4PpqpjX4ykaNWz632f9LoAAA</XPD:REF>
+<XPD:REF name="Views[3]">c8g9cFZ/yUG4XAFWzDoStQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[14]" type="UMLClass" guid="ZHkGHeLYrka8yYLAwNJP/AAA">
+<XPD:ATTR name="Name" type="string">ManoCash</XPD:ATTR>
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">u5sGw5vBMUeRa/EgU0gwVwAA</XPD:REF>
+<XPD:REF name="Views[1]">6pqiFI0a/0uDXT8NRd14kQAA</XPD:REF>
+<XPD:REF name="Views[2]">0S7MS1ot4EuI4qhp7569AgAA</XPD:REF>
+<XPD:REF name="Views[3]">Wwl2xg0CxUSHwuE8w5R7YwAA</XPD:REF>
+<XPD:ATTR name="#Generalizations" type="integer">1</XPD:ATTR>
+<XPD:REF name="Generalizations[0]">5MnhV3jcYUO6Ex4SjB28+wAA</XPD:REF>
+<XPD:ATTR name="#Associations" type="integer">2</XPD:ATTR>
+<XPD:REF name="Associations[0]">zFn947T00EyWotrifDOpxwAA</XPD:REF>
+<XPD:REF name="Associations[1]">uWMJg7CZFUeBazpGjTk2OgAA</XPD:REF>
+<XPD:ATTR name="#Attributes" type="integer">3</XPD:ATTR>
+<XPD:OBJ name="Attributes[0]" type="UMLAttribute" guid="uQLj4bFe4kesvsecocCInAAA">
+<XPD:ATTR name="Name" type="string">rake</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">ZHkGHeLYrka8yYLAwNJP/AAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[1]" type="UMLAttribute" guid="teIJMq6ZAUG4mTK/QfUQZwAA">
+<XPD:ATTR name="Name" type="string">alias</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Alias</XPD:ATTR>
+<XPD:REF name="Owner">ZHkGHeLYrka8yYLAwNJP/AAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[2]" type="UMLAttribute" guid="m/3Y1qEqCk651hpEYWxkeQAA">
+<XPD:ATTR name="Name" type="string">seats</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">int</XPD:ATTR>
+<XPD:REF name="Owner">ZHkGHeLYrka8yYLAwNJP/AAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[15]" type="UMLClass" guid="T5m4l3jmkUixVDDswp7NnAAA">
+<XPD:ATTR name="Name" type="string">ManoTorneo</XPD:ATTR>
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">nEIWCH4WHkqu+Yp/pWaeRAAA</XPD:REF>
+<XPD:REF name="Views[1]">ckUm9PlCv0CHKVJX9oO8CgAA</XPD:REF>
+<XPD:REF name="Views[2]">tdujK2JUPE2sa577+2vxsAAA</XPD:REF>
+<XPD:REF name="Views[3]">JdEYpZHhh0e9BXovY46HgQAA</XPD:REF>
+<XPD:ATTR name="#Generalizations" type="integer">1</XPD:ATTR>
+<XPD:REF name="Generalizations[0]">ToL2YY+kNkCVyLVIqvHEsgAA</XPD:REF>
+<XPD:ATTR name="#Associations" type="integer">3</XPD:ATTR>
+<XPD:REF name="Associations[0]">XeZCbQs7RkuDJD8nK97BiAAA</XPD:REF>
+<XPD:REF name="Associations[1]">xPnfgnWHr02phJyZK8J43QAA</XPD:REF>
+<XPD:REF name="Associations[2]">yLSDL/4Te0CY7Pw77G8yBgAA</XPD:REF>
+<XPD:ATTR name="#Attributes" type="integer">3</XPD:ATTR>
+<XPD:OBJ name="Attributes[0]" type="UMLAttribute" guid="24V2Y7tbJU+pJ0q8HuHjewAA">
+<XPD:ATTR name="Name" type="string">bigBlind</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">T5m4l3jmkUixVDDswp7NnAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[1]" type="UMLAttribute" guid="ER4ySbqeWkOjrIxRVwkxjwAA">
+<XPD:ATTR name="Name" type="string">smallBlind</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">T5m4l3jmkUixVDDswp7NnAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[2]" type="UMLAttribute" guid="a1zvCb7Z2UuNPtbc6yjTMQAA">
+<XPD:ATTR name="Name" type="string">ante</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">T5m4l3jmkUixVDDswp7NnAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[16]" type="UMLGeneralization" guid="5MnhV3jcYUO6Ex4SjB28+wAA">
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:REF name="Child">ZHkGHeLYrka8yYLAwNJP/AAA</XPD:REF>
+<XPD:REF name="Parent">XEi6pcOR5U+V/IwdPT3R4gAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">hYswzSH/u0i/npzKN+YcUgAA</XPD:REF>
+<XPD:REF name="Views[1]">nFCLBnwqv0KOQNLsNjd18AAA</XPD:REF>
+<XPD:REF name="Views[2]">J44hxAhO10KXHTCx53OhDgAA</XPD:REF>
+<XPD:REF name="Views[3]">bnPaWmWarEaUQ8kxC7QPSAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[17]" type="UMLGeneralization" guid="ToL2YY+kNkCVyLVIqvHEsgAA">
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:REF name="Child">T5m4l3jmkUixVDDswp7NnAAA</XPD:REF>
+<XPD:REF name="Parent">XEi6pcOR5U+V/IwdPT3R4gAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">o25Mj6WR6kWyItgm8tALCwAA</XPD:REF>
+<XPD:REF name="Views[1]">pShQKHehl0ydWyplCvQyugAA</XPD:REF>
+<XPD:REF name="Views[2]">LeNq+pHjxUiDNfyCpScBZwAA</XPD:REF>
+<XPD:REF name="Views[3]">WZ6ZayftPE+nsuy852BoPwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[18]" type="UMLClass" guid="P6IC4acziE+KpkN9D8WkUwAA">
+<XPD:ATTR name="Name" type="string">Torneo</XPD:ATTR>
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">ETo/OmD4GEmcxmNfnGCQDwAA</XPD:REF>
+<XPD:REF name="Views[1]">bF91wSMTxk2mMQLpyX7n5QAA</XPD:REF>
+<XPD:REF name="Views[2]">8nUQmuQbxUa54ud5Ob51MQAA</XPD:REF>
+<XPD:REF name="Views[3]">Cw+7sbgOWk23n+AXWnvGqAAA</XPD:REF>
+<XPD:ATTR name="#Associations" type="integer">5</XPD:ATTR>
+<XPD:REF name="Associations[0]">7NyaCIie6ESwR3qBhRDGrAAA</XPD:REF>
+<XPD:REF name="Associations[1]">oGHxQTvxCkyqXlahqSlbnwAA</XPD:REF>
+<XPD:REF name="Associations[2]">q1y4Rh+FkUuVMAH1qfi1cAAA</XPD:REF>
+<XPD:REF name="Associations[3]">nSUQm54tlUOfXa4x9VvUhQAA</XPD:REF>
+<XPD:REF name="Associations[4]">gfz3V8+lFE6Ugl3Ms0whiwAA</XPD:REF>
+<XPD:ATTR name="#Attributes" type="integer">12</XPD:ATTR>
+<XPD:OBJ name="Attributes[0]" type="UMLAttribute" guid="W/yjYDUkdESLWTidOZRy3gAA">
+<XPD:ATTR name="Name" type="string">buyin</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">P6IC4acziE+KpkN9D8WkUwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[1]" type="UMLAttribute" guid="7ZUne/ahI0y1NJVQwk1OEAAA">
+<XPD:ATTR name="Name" type="string">oraInizio</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Date</XPD:ATTR>
+<XPD:REF name="Owner">P6IC4acziE+KpkN9D8WkUwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[2]" type="UMLAttribute" guid="pEa9IRVzG0e5bw3DTt/FPQAA">
+<XPD:ATTR name="Name" type="string">durata</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">P6IC4acziE+KpkN9D8WkUwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[3]" type="UMLAttribute" guid="/Aj45xz+H0ucTWoriEG/1wAA">
+<XPD:ATTR name="Name" type="string">entrees</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">int</XPD:ATTR>
+<XPD:REF name="Owner">P6IC4acziE+KpkN9D8WkUwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[4]" type="UMLAttribute" guid="KK8tpu0fqU2GCNkOyf00xQAA">
+<XPD:ATTR name="Name" type="string">vincita</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">P6IC4acziE+KpkN9D8WkUwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[5]" type="UMLAttribute" guid="rKaccdxUeUixMkj0iC5HxAAA">
+<XPD:ATTR name="Name" type="string">profitto</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">P6IC4acziE+KpkN9D8WkUwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[6]" type="UMLAttribute" guid="suroWhTP8UiKieJgrVUY6QAA">
+<XPD:ATTR name="Name" type="string">posFinale</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">int</XPD:ATTR>
+<XPD:REF name="Owner">P6IC4acziE+KpkN9D8WkUwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[7]" type="UMLAttribute" guid="vpWdlXmisE6WGOBcICZgvAAA">
+<XPD:ATTR name="Name" type="string">id</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">int</XPD:ATTR>
+<XPD:REF name="Owner">P6IC4acziE+KpkN9D8WkUwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[8]" type="UMLAttribute" guid="07hZsDAjVUSGp9zehV8B8wAA">
+<XPD:ATTR name="Name" type="string">rake</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">P6IC4acziE+KpkN9D8WkUwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[9]" type="UMLAttribute" guid="QhFLmDTJ0EiekLujJ9yGxQAA">
+<XPD:ATTR name="Name" type="string">roi</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">P6IC4acziE+KpkN9D8WkUwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[10]" type="UMLAttribute" guid="bmsL1PFcyUiOH1IX7DTjQQAA">
+<XPD:ATTR name="Name" type="string">alias</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Alias</XPD:ATTR>
+<XPD:REF name="Owner">P6IC4acziE+KpkN9D8WkUwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[11]" type="UMLAttribute" guid="+3ZnUPHxEka/aU4uuWZimwAA">
+<XPD:ATTR name="Name" type="string">seats</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">int</XPD:ATTR>
+<XPD:REF name="Owner">P6IC4acziE+KpkN9D8WkUwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[19]" type="UMLAssociation" guid="17GhKQ3F/UORwTIxAYKwGAAA">
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Connections" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Connections[0]" type="UMLAssociationEnd" guid="7NyaCIie6ESwR3qBhRDGrAAA">
+<XPD:REF name="Association">17GhKQ3F/UORwTIxAYKwGAAA</XPD:REF>
+<XPD:REF name="Participant">P6IC4acziE+KpkN9D8WkUwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Connections[1]" type="UMLAssociationEnd" guid="XeZCbQs7RkuDJD8nK97BiAAA">
+<XPD:ATTR name="Aggregation" type="UMLAggregationKind">akAggregate</XPD:ATTR>
+<XPD:REF name="Association">17GhKQ3F/UORwTIxAYKwGAAA</XPD:REF>
+<XPD:REF name="Participant">T5m4l3jmkUixVDDswp7NnAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[20]" type="UMLClass" guid="9ohk9ZJC9EGLdra2aSU5hwAA">
+<XPD:ATTR name="Name" type="string">Valuta</XPD:ATTR>
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#TypedFeatures" type="integer">1</XPD:ATTR>
+<XPD:REF name="TypedFeatures[0]">IWQ2UK7WzUuKdu353qyGJAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[21]" type="UMLAssociation" guid="tq1JTIJEskCgukExex+bLAAA">
+<XPD:ATTR name="Name" type="string">contiene</XPD:ATTR>
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Connections" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Connections[0]" type="UMLAssociationEnd" guid="oGHxQTvxCkyqXlahqSlbnwAA">
+<XPD:REF name="Association">tq1JTIJEskCgukExex+bLAAA</XPD:REF>
+<XPD:REF name="Participant">P6IC4acziE+KpkN9D8WkUwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Connections[1]" type="UMLAssociationEnd" guid="xPnfgnWHr02phJyZK8J43QAA">
+<XPD:ATTR name="Aggregation" type="UMLAggregationKind">akAggregate</XPD:ATTR>
+<XPD:REF name="Association">tq1JTIJEskCgukExex+bLAAA</XPD:REF>
+<XPD:REF name="Participant">T5m4l3jmkUixVDDswp7NnAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[22]" type="UMLAssociation" guid="XusGin1AhkuRyP3rM2nVxgAA">
+<XPD:ATTR name="Name" type="string">contiene</XPD:ATTR>
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">s9/X3QfJLki9Zb95RVre9wAA</XPD:REF>
+<XPD:REF name="Views[1]">/5Ex0YyMBkaVF/BOm+ZLbgAA</XPD:REF>
+<XPD:REF name="Views[2]">SouO8BCrvkuOf7RrCQYL2wAA</XPD:REF>
+<XPD:REF name="Views[3]">a4WrmlpZCki2QcFLs+56LwAA</XPD:REF>
+<XPD:ATTR name="#Connections" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Connections[0]" type="UMLAssociationEnd" guid="yLSDL/4Te0CY7Pw77G8yBgAA">
+<XPD:ATTR name="Multiplicity" type="string">1..*</XPD:ATTR>
+<XPD:REF name="Association">XusGin1AhkuRyP3rM2nVxgAA</XPD:REF>
+<XPD:REF name="Participant">T5m4l3jmkUixVDDswp7NnAAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">aYM3UtX5eE22yF3siuLpCwAA</XPD:REF>
+<XPD:REF name="Views[1]">LpT7pYih9UyAslG/W7Tx6AAA</XPD:REF>
+<XPD:REF name="Views[2]">I4ATcP9bg0OJOQDRBa5PvwAA</XPD:REF>
+<XPD:REF name="Views[3]">8XiK6mqvF0aGiD4BmYf2RAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Connections[1]" type="UMLAssociationEnd" guid="q1y4Rh+FkUuVMAH1qfi1cAAA">
+<XPD:ATTR name="Aggregation" type="UMLAggregationKind">akAggregate</XPD:ATTR>
+<XPD:ATTR name="Multiplicity" type="string">1</XPD:ATTR>
+<XPD:REF name="Association">XusGin1AhkuRyP3rM2nVxgAA</XPD:REF>
+<XPD:REF name="Participant">P6IC4acziE+KpkN9D8WkUwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">l+xFiJTQL0uo3WAQBxBQGgAA</XPD:REF>
+<XPD:REF name="Views[1]">z0AT9gYRrkuHQxIW5vo9YgAA</XPD:REF>
+<XPD:REF name="Views[2]">a40hWId6uEeew5F39zR5CQAA</XPD:REF>
+<XPD:REF name="Views[3]">+/tMbZXBsE+AnxIxLNVoOQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[23]" type="UMLClass" guid="j31mt8LH5UOAFW/YcTvMNQAA">
+<XPD:ATTR name="Name" type="string">Sessione</XPD:ATTR>
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">2T9aPiHcLUG+57sDH9B06gAA</XPD:REF>
+<XPD:REF name="Views[1]">38KKVEg8SkCd9aaqDPYvjwAA</XPD:REF>
+<XPD:REF name="Views[2]">X5PRPKmtlUOExq1gYWxaNwAA</XPD:REF>
+<XPD:REF name="Views[3]">TLdcBJDgpE25tZywUG/aYwAA</XPD:REF>
+<XPD:ATTR name="#Specializations" type="integer">2</XPD:ATTR>
+<XPD:REF name="Specializations[0]">IltS5cCTa0aSaCpDdMAk9gAA</XPD:REF>
+<XPD:REF name="Specializations[1]">vE5nAUUXw0KJZJucA/+7SAAA</XPD:REF>
+<XPD:ATTR name="#Associations" type="integer">2</XPD:ATTR>
+<XPD:REF name="Associations[0]">jDPPlkvbjk+3xRf6caT53wAA</XPD:REF>
+<XPD:REF name="Associations[1]">XRvtTZG9GUCPJN010/fOWAAA</XPD:REF>
+<XPD:ATTR name="#Attributes" type="integer">5</XPD:ATTR>
+<XPD:OBJ name="Attributes[0]" type="UMLAttribute" guid="boazARMquUWHNDqZRjaqAAAA">
+<XPD:ATTR name="Name" type="string">orainizio</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Date</XPD:ATTR>
+<XPD:REF name="Owner">j31mt8LH5UOAFW/YcTvMNQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[1]" type="UMLAttribute" guid="kmkfDjY0zkC5L7At1q3IQwAA">
+<XPD:ATTR name="Name" type="string">durata</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">j31mt8LH5UOAFW/YcTvMNQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[2]" type="UMLAttribute" guid="zrmnXxBJh0CiRK5bb2U0awAA">
+<XPD:ATTR name="Name" type="string">profitto</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Double</XPD:ATTR>
+<XPD:REF name="Owner">j31mt8LH5UOAFW/YcTvMNQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[3]" type="UMLAttribute" guid="y+e7T4BiV0KruqhRknpJkQAA">
+<XPD:ATTR name="Name" type="string">id</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">int</XPD:ATTR>
+<XPD:REF name="Owner">j31mt8LH5UOAFW/YcTvMNQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[4]" type="UMLAttribute" guid="rf7WYVWECkG+X2sGCTmzqgAA">
+<XPD:ATTR name="Name" type="string">rake</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">j31mt8LH5UOAFW/YcTvMNQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[24]" type="UMLAssociation" guid="z+vqBJ9O4EeN/MP/1nPKTgAA">
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Connections" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Connections[0]" type="UMLAssociationEnd" guid="jDPPlkvbjk+3xRf6caT53wAA">
+<XPD:REF name="Association">z+vqBJ9O4EeN/MP/1nPKTgAA</XPD:REF>
+<XPD:REF name="Participant">j31mt8LH5UOAFW/YcTvMNQAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Connections[1]" type="UMLAssociationEnd" guid="clK8CuxekUieKq+AdO33kQAA">
+<XPD:ATTR name="Aggregation" type="UMLAggregationKind">akAggregate</XPD:ATTR>
+<XPD:REF name="Association">z+vqBJ9O4EeN/MP/1nPKTgAA</XPD:REF>
+<XPD:REF name="Participant">XEi6pcOR5U+V/IwdPT3R4gAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[25]" type="UMLAssociation" guid="JlBZfqhAZE6825cJrV10ZAAA">
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Connections" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Connections[0]" type="UMLAssociationEnd" guid="qu8+MbQ3Dk+Bcw4hsdaapgAA">
+<XPD:REF name="Association">JlBZfqhAZE6825cJrV10ZAAA</XPD:REF>
+<XPD:REF name="Participant">XEi6pcOR5U+V/IwdPT3R4gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Connections[1]" type="UMLAssociationEnd" guid="XRvtTZG9GUCPJN010/fOWAAA">
+<XPD:ATTR name="Aggregation" type="UMLAggregationKind">akAggregate</XPD:ATTR>
+<XPD:REF name="Association">JlBZfqhAZE6825cJrV10ZAAA</XPD:REF>
+<XPD:REF name="Participant">j31mt8LH5UOAFW/YcTvMNQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[26]" type="UMLClass" guid="tUvquDfkRkKoz1jKGkyJAAAA">
+<XPD:ATTR name="Name" type="string">Street</XPD:ATTR>
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">a1JGQ7S4F0+zgsGCNJKn4AAA</XPD:REF>
+<XPD:REF name="Views[1]">lBb9NTwEMUim4Hb4DpuaCgAA</XPD:REF>
+<XPD:REF name="Views[2]">YiSwqgoEY0e4HkBE0VUh1QAA</XPD:REF>
+<XPD:REF name="Views[3]">IRONPKIYakm8vu3GHmNw1wAA</XPD:REF>
+<XPD:ATTR name="#Associations" type="integer">4</XPD:ATTR>
+<XPD:REF name="Associations[0]">13ukelg1ak6xQUHuNlngmQAA</XPD:REF>
+<XPD:REF name="Associations[1]">1LBRQYJdwUGHBHFXxlrNywAA</XPD:REF>
+<XPD:REF name="Associations[2]">Phcv5yobI0alwu1nJkoVnQAA</XPD:REF>
+<XPD:REF name="Associations[3]">4s5uvWNQr0eXaCUdlNni3wAA</XPD:REF>
+<XPD:ATTR name="#Attributes" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Attributes[0]" type="UMLAttribute" guid="usei8ikr8UC8EF2pLVkLpgAA">
+<XPD:ATTR name="Name" type="string">idStreet</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">const</XPD:ATTR>
+<XPD:REF name="Owner">tUvquDfkRkKoz1jKGkyJAAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[1]" type="UMLAttribute" guid="owvvuoo2rU2/ElsxVZ5MYgAA">
+<XPD:ATTR name="Name" type="string">Giocatori</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">List&lt;GiocatoreStreet&gt;</XPD:ATTR>
+<XPD:REF name="Owner">tUvquDfkRkKoz1jKGkyJAAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[27]" type="UMLClass" guid="n5epoQcjuEiQbFRHj3cd2gAA">
+<XPD:ATTR name="Name" type="string">GiocatoreStreet</XPD:ATTR>
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">tRO7Pex64ky0fQGg9yDfFwAA</XPD:REF>
+<XPD:REF name="Views[1]">7F6b6MVUl0ChisazKHi/DgAA</XPD:REF>
+<XPD:REF name="Views[2]">jG1+qzyGfE2fjHPyepx2rgAA</XPD:REF>
+<XPD:REF name="Views[3]">tZGkm+MjPUytDUlMkHfWsQAA</XPD:REF>
+<XPD:ATTR name="#Associations" type="integer">4</XPD:ATTR>
+<XPD:REF name="Associations[0]">t3Y835c+i0qQjZEJPdX6EgAA</XPD:REF>
+<XPD:REF name="Associations[1]">xBkvXCY2ZEuwIl0OkSGYwAAA</XPD:REF>
+<XPD:REF name="Associations[2]">C0ixKLG0/ESKoMuLCDT6fwAA</XPD:REF>
+<XPD:REF name="Associations[3]">2EezP2JYSkuZcFyYQC7ZfgAA</XPD:REF>
+<XPD:ATTR name="#Attributes" type="integer">3</XPD:ATTR>
+<XPD:OBJ name="Attributes[0]" type="UMLAttribute" guid="3mMn1/X330G8QMuBJZ5g7QAA">
+<XPD:ATTR name="Name" type="string">giocatore</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Giocatore</XPD:ATTR>
+<XPD:REF name="Type_">nRVZ/3CPn0+v5/rqvIar4AAA</XPD:REF>
+<XPD:REF name="Owner">n5epoQcjuEiQbFRHj3cd2gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[1]" type="UMLAttribute" guid="8dG0qq8xeEWtgM3IsRJfigAA">
+<XPD:ATTR name="Name" type="string">punto</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Punto</XPD:ATTR>
+<XPD:REF name="Owner">n5epoQcjuEiQbFRHj3cd2gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[2]" type="UMLAttribute" guid="X9AFaJJNo02CdmxBNBXEcwAA">
+<XPD:ATTR name="Name" type="string">azioni</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">List&lt;Azione&gt;</XPD:ATTR>
+<XPD:REF name="Owner">n5epoQcjuEiQbFRHj3cd2gAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[28]" type="UMLAssociation" guid="8flyq3EQsk6UDhZaPnldIwAA">
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Connections" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Connections[0]" type="UMLAssociationEnd" guid="13ukelg1ak6xQUHuNlngmQAA">
+<XPD:REF name="Association">8flyq3EQsk6UDhZaPnldIwAA</XPD:REF>
+<XPD:REF name="Participant">tUvquDfkRkKoz1jKGkyJAAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Connections[1]" type="UMLAssociationEnd" guid="t3Y835c+i0qQjZEJPdX6EgAA">
+<XPD:ATTR name="Aggregation" type="UMLAggregationKind">akAggregate</XPD:ATTR>
+<XPD:REF name="Association">8flyq3EQsk6UDhZaPnldIwAA</XPD:REF>
+<XPD:REF name="Participant">n5epoQcjuEiQbFRHj3cd2gAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[29]" type="UMLAssociation" guid="BO9nY1UH3EW/PqpgQs5SUQAA">
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Connections" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Connections[0]" type="UMLAssociationEnd" guid="zaFFx5ihF06Js01giyMknAAA">
+<XPD:REF name="Association">BO9nY1UH3EW/PqpgQs5SUQAA</XPD:REF>
+<XPD:REF name="Participant">kyUZ1mWT6Eihjwgu/wayBAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Connections[1]" type="UMLAssociationEnd" guid="1LBRQYJdwUGHBHFXxlrNywAA">
+<XPD:REF name="Association">BO9nY1UH3EW/PqpgQs5SUQAA</XPD:REF>
+<XPD:REF name="Participant">tUvquDfkRkKoz1jKGkyJAAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[30]" type="UMLAssociation" guid="DS7d4vTYn0eZcWnWMn6zIwAA">
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">BAJfVCG6Ck2+BPvRznYvnQAA</XPD:REF>
+<XPD:REF name="Views[1]">0jRKVeoAT0iyNO6Jt8vOKAAA</XPD:REF>
+<XPD:REF name="Views[2]">3+bMQn/bN0itQ+wpzYB0xwAA</XPD:REF>
+<XPD:REF name="Views[3]">u+W7UJQ/q0KUDO+r5qLGyQAA</XPD:REF>
+<XPD:ATTR name="#Connections" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Connections[0]" type="UMLAssociationEnd" guid="xBkvXCY2ZEuwIl0OkSGYwAAA">
+<XPD:REF name="Association">DS7d4vTYn0eZcWnWMn6zIwAA</XPD:REF>
+<XPD:REF name="Participant">n5epoQcjuEiQbFRHj3cd2gAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">uTJKMAwj+kiHFeXSmbnIbAAA</XPD:REF>
+<XPD:REF name="Views[1]">5por7g1rjEyaqnOsvQHrkwAA</XPD:REF>
+<XPD:REF name="Views[2]">5Ag7crRBokODwbkODSzRPgAA</XPD:REF>
+<XPD:REF name="Views[3]">p5+d24Fan0GCuluI2sRqtwAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Connections[1]" type="UMLAssociationEnd" guid="Phcv5yobI0alwu1nJkoVnQAA">
+<XPD:ATTR name="Aggregation" type="UMLAggregationKind">akAggregate</XPD:ATTR>
+<XPD:REF name="Association">DS7d4vTYn0eZcWnWMn6zIwAA</XPD:REF>
+<XPD:REF name="Participant">tUvquDfkRkKoz1jKGkyJAAAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">faN86XfeP0S39bJr1VYRSQAA</XPD:REF>
+<XPD:REF name="Views[1]">txfUkK8/u0OGTjRlTBWGwQAA</XPD:REF>
+<XPD:REF name="Views[2]">2AC5QT4qy0OG4AYISATyUQAA</XPD:REF>
+<XPD:REF name="Views[3]">y1Bj9vNs2U6/CNptWXZbjwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[31]" type="UMLAssociation" guid="bW5mj0djLUyTTPUgCFidgQAA">
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">vrhIitKdWEeGtGRZkmQk9AAA</XPD:REF>
+<XPD:REF name="Views[1]">59qujlPnLUecXEAnb2/2LAAA</XPD:REF>
+<XPD:REF name="Views[2]">2dti+npRZUiK9gqwmezFCwAA</XPD:REF>
+<XPD:REF name="Views[3]">AlYTu38vKEK/dX/73azhwgAA</XPD:REF>
+<XPD:ATTR name="#Connections" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Connections[0]" type="UMLAssociationEnd" guid="OR4iXf2JFUWMHSz/Yv1F+QAA">
+<XPD:REF name="Association">bW5mj0djLUyTTPUgCFidgQAA</XPD:REF>
+<XPD:REF name="Participant">j0mhtGf37UmBfgltICzpZwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">NRKGc/xngE6FHFzpZe6pBwAA</XPD:REF>
+<XPD:REF name="Views[1]">FC7Gbo7WL0Oyelu5GddbZAAA</XPD:REF>
+<XPD:REF name="Views[2]">wBhoTHghs0mv5YpYxhjPhwAA</XPD:REF>
+<XPD:REF name="Views[3]">VfYGhjv+r0+LtL0t/9Hf3gAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Connections[1]" type="UMLAssociationEnd" guid="C0ixKLG0/ESKoMuLCDT6fwAA">
+<XPD:ATTR name="Aggregation" type="UMLAggregationKind">akAggregate</XPD:ATTR>
+<XPD:REF name="Association">bW5mj0djLUyTTPUgCFidgQAA</XPD:REF>
+<XPD:REF name="Participant">n5epoQcjuEiQbFRHj3cd2gAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">MPqvbEmpxEmrTS0FNjcpgwAA</XPD:REF>
+<XPD:REF name="Views[1]">ToLwZOkumkehHGBNVWJuGAAA</XPD:REF>
+<XPD:REF name="Views[2]">1veoneg4GEifk/HQnlPpTQAA</XPD:REF>
+<XPD:REF name="Views[3]">mLpqCB1RaUK+1LqBYI20OgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[32]" type="UMLAssociation" guid="X9wIph0/BUyZouiDopImdwAA">
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">xNQXI15Q70aebSEldiN94gAA</XPD:REF>
+<XPD:REF name="Views[1]">dSgAUekg10K469nrIhi8CgAA</XPD:REF>
+<XPD:REF name="Views[2]">UnQpAQgL6UmGq3EnEZowkgAA</XPD:REF>
+<XPD:REF name="Views[3]">Kbd3A8BWcEK4HQmg30DVpAAA</XPD:REF>
+<XPD:ATTR name="#Connections" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Connections[0]" type="UMLAssociationEnd" guid="4s5uvWNQr0eXaCUdlNni3wAA">
+<XPD:REF name="Association">X9wIph0/BUyZouiDopImdwAA</XPD:REF>
+<XPD:REF name="Participant">tUvquDfkRkKoz1jKGkyJAAAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">ajw98ZwEbEuF2nSjGxVRegAA</XPD:REF>
+<XPD:REF name="Views[1]">lbd5aNV/b0iPoZVnL6T62QAA</XPD:REF>
+<XPD:REF name="Views[2]">JY1bSBxArk2vvetznq/DjwAA</XPD:REF>
+<XPD:REF name="Views[3]">ehLMgp8hqUmrfQQXQxorvgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Connections[1]" type="UMLAssociationEnd" guid="2F1q6Fvqf0WzJKzl8AFJxQAA">
+<XPD:ATTR name="Aggregation" type="UMLAggregationKind">akAggregate</XPD:ATTR>
+<XPD:REF name="Association">X9wIph0/BUyZouiDopImdwAA</XPD:REF>
+<XPD:REF name="Participant">XEi6pcOR5U+V/IwdPT3R4gAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">f12dX26lwkSPEH6kNOnk+gAA</XPD:REF>
+<XPD:REF name="Views[1]">hl2LjIBbE0OLT1Y6iZT56gAA</XPD:REF>
+<XPD:REF name="Views[2]">owZmDBgpt0aPbL1SNY3dVwAA</XPD:REF>
+<XPD:REF name="Views[3]">+k2V3k8fAU6JdVNFayfHjgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[33]" type="UMLAssociation" guid="eoG8T8xyaEqIbqu1yi9GpgAA">
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">98GpFeKE50uXCRhqz3ag3QAA</XPD:REF>
+<XPD:REF name="Views[1]">dCvmzYhm6ES3Mf6K1x43dwAA</XPD:REF>
+<XPD:REF name="Views[2]">KadziklS6ECrexotj4qZ4AAA</XPD:REF>
+<XPD:REF name="Views[3]">bbyMp5cTAEmjkFBa/k25QwAA</XPD:REF>
+<XPD:ATTR name="#Connections" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Connections[0]" type="UMLAssociationEnd" guid="27vAqkxD2Uuen+u+HWFF3gAA">
+<XPD:REF name="Association">eoG8T8xyaEqIbqu1yi9GpgAA</XPD:REF>
+<XPD:REF name="Participant">nRVZ/3CPn0+v5/rqvIar4AAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">PTdzF3AgJUmr5Sm/lHQiXgAA</XPD:REF>
+<XPD:REF name="Views[1]">fECANzdOF0ykjfodk9d6qwAA</XPD:REF>
+<XPD:REF name="Views[2]">mZE0UqL+u0++SO21SvmyjgAA</XPD:REF>
+<XPD:REF name="Views[3]">7PrRmdQ/nk+j8DWJppieBAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Connections[1]" type="UMLAssociationEnd" guid="2EezP2JYSkuZcFyYQC7ZfgAA">
+<XPD:ATTR name="Aggregation" type="UMLAggregationKind">akAggregate</XPD:ATTR>
+<XPD:REF name="Association">eoG8T8xyaEqIbqu1yi9GpgAA</XPD:REF>
+<XPD:REF name="Participant">n5epoQcjuEiQbFRHj3cd2gAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">oBtqaf630UKIR/8JrXZxUAAA</XPD:REF>
+<XPD:REF name="Views[1]">59js8mj6Yk+GCq/56cHeUAAA</XPD:REF>
+<XPD:REF name="Views[2]">+CxHI6zMMk2VnT7j70jiLgAA</XPD:REF>
+<XPD:REF name="Views[3]">yNrL9AzyxEqaLxexI8lVTgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[34]" type="UMLClass" guid="QZQ5I/t/oEKvvvCbWIFArwAA">
+<XPD:ATTR name="Name" type="string">SessioneCash</XPD:ATTR>
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">Ir+GsOCdDUCR2T2PAZwksgAA</XPD:REF>
+<XPD:REF name="Views[1]">RblgEy4JZkq0LxZIjUVP0QAA</XPD:REF>
+<XPD:REF name="Views[2]">4AdKXxS7IE+xsbP9eGuccQAA</XPD:REF>
+<XPD:REF name="Views[3]">wrvdtsqT/U+K411KusofKQAA</XPD:REF>
+<XPD:ATTR name="#Generalizations" type="integer">1</XPD:ATTR>
+<XPD:REF name="Generalizations[0]">IltS5cCTa0aSaCpDdMAk9gAA</XPD:REF>
+<XPD:ATTR name="#Associations" type="integer">1</XPD:ATTR>
+<XPD:REF name="Associations[0]">bQR/SylKPE+KM4lCcQHjqQAA</XPD:REF>
+<XPD:ATTR name="#Attributes" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="Attributes[0]" type="UMLAttribute" guid="qur7AlsL6U6xU6/P0IdLBQAA">
+<XPD:ATTR name="Name" type="string">limiteMax</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">QZQ5I/t/oEKvvvCbWIFArwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[35]" type="UMLClass" guid="4L7fyI1niUKoICC1/dbKBAAA">
+<XPD:ATTR name="Name" type="string">SessioneTour</XPD:ATTR>
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">OnKxmNJf3UeDqVKCwzvE7wAA</XPD:REF>
+<XPD:REF name="Views[1]">kGUaPogGS0ais+8x2dp9qAAA</XPD:REF>
+<XPD:REF name="Views[2]">42YXingo4k2RVCVCuB8aVAAA</XPD:REF>
+<XPD:REF name="Views[3]">BhyXpyiBZUWTmsaT/loHRQAA</XPD:REF>
+<XPD:ATTR name="#Generalizations" type="integer">1</XPD:ATTR>
+<XPD:REF name="Generalizations[0]">vE5nAUUXw0KJZJucA/+7SAAA</XPD:REF>
+<XPD:ATTR name="#Associations" type="integer">1</XPD:ATTR>
+<XPD:REF name="Associations[0]">qJX5mYYzn0O1Eqq/VMTYzgAA</XPD:REF>
+<XPD:ATTR name="#Attributes" type="integer">4</XPD:ATTR>
+<XPD:OBJ name="Attributes[0]" type="UMLAttribute" guid="n2r4Zh5lqkGqou/LqodsOgAA">
+<XPD:ATTR name="Name" type="string">roi</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">4L7fyI1niUKoICC1/dbKBAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[1]" type="UMLAttribute" guid="g3l7mbAD2EeIBpqjw8/xFwAA">
+<XPD:ATTR name="Name" type="string">vincita</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">4L7fyI1niUKoICC1/dbKBAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[2]" type="UMLAttribute" guid="OjET32scOEabKoS+JvXIvAAA">
+<XPD:ATTR name="Name" type="string">buyins</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">4L7fyI1niUKoICC1/dbKBAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[3]" type="UMLAttribute" guid="xXqNYw4pfUKNaWz8ign5sgAA">
+<XPD:ATTR name="Name" type="string">avgBuyin</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">double</XPD:ATTR>
+<XPD:REF name="Owner">4L7fyI1niUKoICC1/dbKBAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[36]" type="UMLGeneralization" guid="IltS5cCTa0aSaCpDdMAk9gAA">
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:REF name="Child">QZQ5I/t/oEKvvvCbWIFArwAA</XPD:REF>
+<XPD:REF name="Parent">j31mt8LH5UOAFW/YcTvMNQAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">cvv3kVZoy06i1bTsRq+nDQAA</XPD:REF>
+<XPD:REF name="Views[1]">EFrJMPQDI0CuBHSbQsOw0AAA</XPD:REF>
+<XPD:REF name="Views[2]">02k5eJN7R0iUaGiWGqy30gAA</XPD:REF>
+<XPD:REF name="Views[3]">YczbXFgKrUCiLQg4x8X7wAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[37]" type="UMLGeneralization" guid="vE5nAUUXw0KJZJucA/+7SAAA">
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:REF name="Child">4L7fyI1niUKoICC1/dbKBAAA</XPD:REF>
+<XPD:REF name="Parent">j31mt8LH5UOAFW/YcTvMNQAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">gfMPNfMDB0W/rDu/NDiHQgAA</XPD:REF>
+<XPD:REF name="Views[1]">PWin5VU6Ykef5ojm/lEAZgAA</XPD:REF>
+<XPD:REF name="Views[2]">mh9jWKTLGU26EnfXxAmWxQAA</XPD:REF>
+<XPD:REF name="Views[3]">jBqJ3jmkFkGnkMKxnBGjxAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[38]" type="UMLAssociation" guid="iRYb7E8b2EyEwR5qUkuoMQAA">
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">EDanbopG0EGLfcy7+scJ1gAA</XPD:REF>
+<XPD:REF name="Views[1]">cPBoviACGEWdiqbrzl3kHQAA</XPD:REF>
+<XPD:REF name="Views[2]">qqMcE1RbPUe2uivP7tZqEQAA</XPD:REF>
+<XPD:REF name="Views[3]">1dJ2iZL8r0OOy9+2NkJiMQAA</XPD:REF>
+<XPD:ATTR name="#Connections" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Connections[0]" type="UMLAssociationEnd" guid="zFn947T00EyWotrifDOpxwAA">
+<XPD:REF name="Association">iRYb7E8b2EyEwR5qUkuoMQAA</XPD:REF>
+<XPD:REF name="Participant">ZHkGHeLYrka8yYLAwNJP/AAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">XmCS62r+aU6mWYIhiNnK+gAA</XPD:REF>
+<XPD:REF name="Views[1]">1IeWIxFI+kGqWhdPqRx0HAAA</XPD:REF>
+<XPD:REF name="Views[2]">10XYS65y5EylLK7y6nivsAAA</XPD:REF>
+<XPD:REF name="Views[3]">ILy4RjdmmkeZnNewzrYNNAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Connections[1]" type="UMLAssociationEnd" guid="bQR/SylKPE+KM4lCcQHjqQAA">
+<XPD:ATTR name="Aggregation" type="UMLAggregationKind">akAggregate</XPD:ATTR>
+<XPD:REF name="Association">iRYb7E8b2EyEwR5qUkuoMQAA</XPD:REF>
+<XPD:REF name="Participant">QZQ5I/t/oEKvvvCbWIFArwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">NwDzmcaWnEupRhNYMobeYAAA</XPD:REF>
+<XPD:REF name="Views[1]">q3Go4GxBVUez1WzzNnNbyAAA</XPD:REF>
+<XPD:REF name="Views[2]">giUL4MqH0kWFcgm3/4LQbQAA</XPD:REF>
+<XPD:REF name="Views[3]">R295WIY6rUqQ0zRjRf66/AAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[39]" type="UMLAssociation" guid="jxR6rC1IZEGd/2eJyOxU7QAA">
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">X4u4aucnwk+OTHCcFyUO6gAA</XPD:REF>
+<XPD:REF name="Views[1]">QdGtqTr8zUio+VN4Qo8ApwAA</XPD:REF>
+<XPD:REF name="Views[2]">W6+2Wy4dmE+QPneLAqSUTgAA</XPD:REF>
+<XPD:REF name="Views[3]">HauM/jXAOEeR2mrjGA/dYwAA</XPD:REF>
+<XPD:ATTR name="#Connections" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Connections[0]" type="UMLAssociationEnd" guid="nSUQm54tlUOfXa4x9VvUhQAA">
+<XPD:REF name="Association">jxR6rC1IZEGd/2eJyOxU7QAA</XPD:REF>
+<XPD:REF name="Participant">P6IC4acziE+KpkN9D8WkUwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">eZ3pTuaN5kG1UzDH5FlwzgAA</XPD:REF>
+<XPD:REF name="Views[1]">RCCzHzDGcE28oW0F7sVREgAA</XPD:REF>
+<XPD:REF name="Views[2]">uPoRiYuU9UO7bQVkQ4MF3wAA</XPD:REF>
+<XPD:REF name="Views[3]">GkennSMCJ0qRF75iWGJv2AAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Connections[1]" type="UMLAssociationEnd" guid="qJX5mYYzn0O1Eqq/VMTYzgAA">
+<XPD:ATTR name="Aggregation" type="UMLAggregationKind">akAggregate</XPD:ATTR>
+<XPD:REF name="Association">jxR6rC1IZEGd/2eJyOxU7QAA</XPD:REF>
+<XPD:REF name="Participant">4L7fyI1niUKoICC1/dbKBAAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">X0SscDXk1k6MxXEmyJ9Y/AAA</XPD:REF>
+<XPD:REF name="Views[1]">hFUr8NCM2EqlGG/K3DA/RQAA</XPD:REF>
+<XPD:REF name="Views[2]">30salCqTW02DZXDFy0sTDgAA</XPD:REF>
+<XPD:REF name="Views[3]">21INIiYjGUmugPCVoBIR1gAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[40]" type="UMLClass" guid="NiOGyPStpESY6Q/MRXnNpgAA">
+<XPD:ATTR name="Name" type="string">Alias</XPD:ATTR>
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">dPgLhUpHOE2D6SMgvsaiywAA</XPD:REF>
+<XPD:REF name="Views[1]">G0C2ilspC0yhj0dK/POUfAAA</XPD:REF>
+<XPD:REF name="Views[2]">CuaYJiJd402jnLZT5CVqlwAA</XPD:REF>
+<XPD:REF name="Views[3]">1NBUGXS09Eqfh2Q7wf9gvgAA</XPD:REF>
+<XPD:ATTR name="#Associations" type="integer">2</XPD:ATTR>
+<XPD:REF name="Associations[0]">PDQQ2PAn/0eIKdh3YcY+4gAA</XPD:REF>
+<XPD:REF name="Associations[1]">4iGf/zoyDUWli2N/SMv/LAAA</XPD:REF>
+<XPD:ATTR name="#Attributes" type="integer">3</XPD:ATTR>
+<XPD:OBJ name="Attributes[0]" type="UMLAttribute" guid="6RB0wI07mEqY5R6onWLhaQAA">
+<XPD:ATTR name="Name" type="string">nome</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">String</XPD:ATTR>
+<XPD:REF name="Owner">NiOGyPStpESY6Q/MRXnNpgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[1]" type="UMLAttribute" guid="Zu39IUuP5EGvyh2pg0+waQAA">
+<XPD:ATTR name="Name" type="string">pokerRoom</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">PokerRoom</XPD:ATTR>
+<XPD:REF name="Owner">NiOGyPStpESY6Q/MRXnNpgAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Attributes[2]" type="UMLAttribute" guid="IWQ2UK7WzUuKdu353qyGJAAA">
+<XPD:ATTR name="Name" type="string">valuta</XPD:ATTR>
+<XPD:ATTR name="TypeExpression" type="string">Valuta</XPD:ATTR>
+<XPD:REF name="Type_">9ohk9ZJC9EGLdra2aSU5hwAA</XPD:REF>
+<XPD:REF name="Owner">NiOGyPStpESY6Q/MRXnNpgAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[41]" type="UMLAssociation" guid="wV8ZxvM5OkKnkWatddNjjQAA">
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">Uej6h+Dv/UqrFe6ILu/8QQAA</XPD:REF>
+<XPD:REF name="Views[1]">zYERchOm4EuW8GGzCIIFJAAA</XPD:REF>
+<XPD:REF name="Views[2]">kvvuacB290SMM54XgeDpHwAA</XPD:REF>
+<XPD:REF name="Views[3]">XXZ5NdQOG0yAHj022SXESQAA</XPD:REF>
+<XPD:ATTR name="#Connections" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Connections[0]" type="UMLAssociationEnd" guid="PDQQ2PAn/0eIKdh3YcY+4gAA">
+<XPD:REF name="Association">wV8ZxvM5OkKnkWatddNjjQAA</XPD:REF>
+<XPD:REF name="Participant">NiOGyPStpESY6Q/MRXnNpgAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">R8eGZIlSpUKHAkmwebc32QAA</XPD:REF>
+<XPD:REF name="Views[1]">QzXr9jB4/ku4ZDa5YxEkLwAA</XPD:REF>
+<XPD:REF name="Views[2]">lBvs1yQziEKDnPN5artz4wAA</XPD:REF>
+<XPD:REF name="Views[3]">EfIzEQwwKEKBAZNI7xc9CAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Connections[1]" type="UMLAssociationEnd" guid="gfz3V8+lFE6Ugl3Ms0whiwAA">
+<XPD:ATTR name="Aggregation" type="UMLAggregationKind">akAggregate</XPD:ATTR>
+<XPD:REF name="Association">wV8ZxvM5OkKnkWatddNjjQAA</XPD:REF>
+<XPD:REF name="Participant">P6IC4acziE+KpkN9D8WkUwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">GCr+PMjQm02gHTN+4XnGnAAA</XPD:REF>
+<XPD:REF name="Views[1]">IWFtkYp+EUihVTS/jVdFQAAA</XPD:REF>
+<XPD:REF name="Views[2]">xPNOC6fy6kGDxoLPoHEpbAAA</XPD:REF>
+<XPD:REF name="Views[3]">ZrURZhzjWE2y8sV/KMe/SQAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[42]" type="UMLAssociation" guid="k8XxEERSAk2x9VOBYLI9vAAA">
+<XPD:REF name="Namespace">8Ajj4bPlDUKLVskRkvB7GwAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">NM45dCTAH0WNcyVYkN9yTAAA</XPD:REF>
+<XPD:REF name="Views[1]">5lTww5cR5EaeQ8Ra5aepzgAA</XPD:REF>
+<XPD:REF name="Views[2]">+steblhbTUislnzQxsXqlgAA</XPD:REF>
+<XPD:REF name="Views[3]">Cg3RF0tE4kq4bVzmoKILVwAA</XPD:REF>
+<XPD:ATTR name="#Connections" type="integer">2</XPD:ATTR>
+<XPD:OBJ name="Connections[0]" type="UMLAssociationEnd" guid="4iGf/zoyDUWli2N/SMv/LAAA">
+<XPD:REF name="Association">k8XxEERSAk2x9VOBYLI9vAAA</XPD:REF>
+<XPD:REF name="Participant">NiOGyPStpESY6Q/MRXnNpgAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">HFuf0NC5NkCPZj31BGii9gAA</XPD:REF>
+<XPD:REF name="Views[1]">v7L+UsTefEqBrI16tg0tbAAA</XPD:REF>
+<XPD:REF name="Views[2]">Wtrxmm92bEaj2fwhoqRyJAAA</XPD:REF>
+<XPD:REF name="Views[3]">JG1OG0+PYUe6zvRP8jV1aAAA</XPD:REF>
+</XPD:OBJ>
+<XPD:OBJ name="Connections[1]" type="UMLAssociationEnd" guid="uWMJg7CZFUeBazpGjTk2OgAA">
+<XPD:ATTR name="Aggregation" type="UMLAggregationKind">akAggregate</XPD:ATTR>
+<XPD:REF name="Association">k8XxEERSAk2x9VOBYLI9vAAA</XPD:REF>
+<XPD:REF name="Participant">ZHkGHeLYrka8yYLAwNJP/AAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">CAZNzZEE00SFOGseKYhtaQAA</XPD:REF>
+<XPD:REF name="Views[1]">eNCFMlYN0U2WFoH7hKwJqQAA</XPD:REF>
+<XPD:REF name="Views[2]">ne2WxX48Ukat2nSzRcpPrQAA</XPD:REF>
+<XPD:REF name="Views[3]">vNJtd4mGF0ihZGAK+RMVPwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[3]" type="UMLModel" guid="qrf+/iaMeEWc0vKjDGpEBAAA">
+<XPD:ATTR name="Name" type="string">Implementation Model</XPD:ATTR>
+<XPD:ATTR name="StereotypeProfile" type="string">UMLStandard</XPD:ATTR>
+<XPD:ATTR name="StereotypeName" type="string">implementationModel</XPD:ATTR>
+<XPD:REF name="Namespace">Fwxkg5q3a0mEc8CK2UHypwAA</XPD:REF>
+<XPD:ATTR name="#OwnedDiagrams" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="OwnedDiagrams[0]" type="UMLComponentDiagram" guid="6hEDNK2bO0eVhxeQYnqmvwAA">
+<XPD:ATTR name="Name" type="string">Main</XPD:ATTR>
+<XPD:REF name="DiagramOwner">qrf+/iaMeEWc0vKjDGpEBAAA</XPD:REF>
+<XPD:OBJ name="DiagramView" type="UMLComponentDiagramView" guid="pTed0Wshn0an5Z3P4Qz2tQAA">
+<XPD:REF name="Diagram">6hEDNK2bO0eVhxeQYnqmvwAA</XPD:REF>
+<XPD:ATTR name="#OwnedViews" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="OwnedViews[0]" type="UMLComponentView" guid="f+jGHhuWSECq0VbTdAeiEgAA">
+<XPD:ATTR name="LineColor" type="string">clMaroon</XPD:ATTR>
+<XPD:ATTR name="FillColor" type="string">$00B9FFFF</XPD:ATTR>
+<XPD:ATTR name="Left" type="integer">96</XPD:ATTR>
+<XPD:ATTR name="Top" type="integer">32</XPD:ATTR>
+<XPD:ATTR name="Width" type="integer">708</XPD:ATTR>
+<XPD:ATTR name="Height" type="integer">448</XPD:ATTR>
+<XPD:REF name="Model">kyUZ1mWT6Eihjwgu/wayBAAA</XPD:REF>
+<XPD:OBJ name="NameCompartment" type="UMLNameCompartmentView" guid="sdd/+cfdDEqwa1cBT3eXLgAA">
+<XPD:OBJ name="NameLabel" type="LabelView" guid="OoGf7or2gE2K+tBq4Vn7TAAA">
+<XPD:ATTR name="FontStyle" type="integer">1</XPD:ATTR>
+<XPD:ATTR name="Text" type="string">Mani</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="StereotypeLabel" type="LabelView" guid="t9SWTdwq4kaE8J35Jd36fgAA">
+<XPD:ATTR name="Text" type="string">&lt;&lt;component&gt;&gt;</XPD:ATTR>
+</XPD:OBJ>
+<XPD:OBJ name="PropertyLabel" type="LabelView" guid="t3r7qUAzUEShfLm2jcOJZwAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="ResidentCompartment" type="UMLResidentCompartmentView" guid="Phzgu/HhrkqxyZl5Z0r9uAAA">
+<XPD:ATTR name="Visible" type="boolean">False</XPD:ATTR>
+<XPD:REF name="Model">kyUZ1mWT6Eihjwgu/wayBAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:ATTR name="#OwnedElements" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="OwnedElements[0]" type="UMLComponent" guid="kyUZ1mWT6Eihjwgu/wayBAAA">
+<XPD:ATTR name="Name" type="string">Mani</XPD:ATTR>
+<XPD:ATTR name="StereotypeName" type="string">component</XPD:ATTR>
+<XPD:REF name="Namespace">qrf+/iaMeEWc0vKjDGpEBAAA</XPD:REF>
+<XPD:ATTR name="#Views" type="integer">4</XPD:ATTR>
+<XPD:REF name="Views[0]">NYpfknC+PkibFbzAJ/Xv1QAA</XPD:REF>
+<XPD:REF name="Views[1]">8q3vRJhXi0+nhdkJZQjnzwAA</XPD:REF>
+<XPD:REF name="Views[2]">f+jGHhuWSECq0VbTdAeiEgAA</XPD:REF>
+<XPD:REF name="Views[3]">Phzgu/HhrkqxyZl5Z0r9uAAA</XPD:REF>
+<XPD:ATTR name="#Associations" type="integer">1</XPD:ATTR>
+<XPD:REF name="Associations[0]">zaFFx5ihF06Js01giyMknAAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+<XPD:OBJ name="OwnedElements[4]" type="UMLModel" guid="p9YFOsMGrU6fg8nyL/5J/AAA">
+<XPD:ATTR name="Name" type="string">Deployment Model</XPD:ATTR>
+<XPD:ATTR name="StereotypeProfile" type="string">UMLStandard</XPD:ATTR>
+<XPD:ATTR name="StereotypeName" type="string">deploymentModel</XPD:ATTR>
+<XPD:REF name="Namespace">Fwxkg5q3a0mEc8CK2UHypwAA</XPD:REF>
+<XPD:ATTR name="#OwnedDiagrams" type="integer">1</XPD:ATTR>
+<XPD:OBJ name="OwnedDiagrams[0]" type="UMLDeploymentDiagram" guid="mqWICy/b8k2Z2oCCuvKeMwAA">
+<XPD:ATTR name="Name" type="string">Main</XPD:ATTR>
+<XPD:REF name="DiagramOwner">p9YFOsMGrU6fg8nyL/5J/AAA</XPD:REF>
+<XPD:OBJ name="DiagramView" type="UMLDeploymentDiagramView" guid="z8cJFah7d06Qt5w8EA0NQgAA">
+<XPD:REF name="Diagram">mqWICy/b8k2Z2oCCuvKeMwAA</XPD:REF>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:OBJ>
+</XPD:BODY>
+</XPD:PROJECT>

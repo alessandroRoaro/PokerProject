@@ -1,0 +1,82 @@
+N. B.: highestStackAllin è != 0 solo se l'importo dell'all-in è il più alto tra le bet e i raise
+					(va quindi azzerato ad ogni bet o raise)
+
+ALL-IN (lastBet == 0)
+
+amountLastbet = amount
+lastBetCaleld = false
+highestStackAllin = amount
+
+
+
+BET --> ALL-IN (amountLastbet != 0 && amountNotCalledlastRaise == 0)
+
+if(amount >= amountLastBet)
+	lastRaiseCalled = false
+	lastBetCalled = true
+	amountNotCalledlastRaise = amount - amountLastbet
+	amountLastBet = amount
+	highestStackAllin = amount
+elseP
+
+
+
+ALL-IN --> ALL-IN (highestSTackAllin != 0)
+
+if(stack >= highestStackAllin)
+	lastRaiseCalled = false
+	lastBetCalled = true
+	amountNotCalledLastRaise = stack - highestStackAllin
+	amountLastBet = amount
+	highestStackAllin = stack
+
+else
+	lastRaiseCalled = false
+	lastBetCalled = true
+	int temp = highestStackAllin - stack
+	if(temp < amountNotCalledLastRaise)
+		amountNotCalledLastRaise = temp
+
+
+
+
+RAISE --> ALL-IN (amountNotCalledlastRaise != 0)
+
+double investAllin = 0, investLastRaiser = 0, chips, temp;
+boolean lastRaiserFound = false;
+for(GiocatoreStreet g : street){
+	temp = 0;
+	if(g.getNome.equals(nome)){
+		for(Azione act : g.getAzioni())
+			investAllin += act.getChips();
+	}
+	else{
+		for(Azione act : g.getAzioni()){
+			chips = act.getChips();
+			temp += chips;
+			if(lastRaiserFound == false && chips == amountLastBet)
+				lastRaiserFound = true;
+		}
+		if(lastRaiserFound = true)
+			investLastRaiser = temp;
+	}
+}
+
+
+if(investAllin >= investLastRaiser){
+	lastRaiseCalled = false;
+	lastBetCalled = true;
+	amountNotCalledlastRaise = investAllin - investLastRaiser;
+	amountLastBet = amount
+	highestStackAllin = amount
+}
+else{
+	lastRaiseCalled = false;
+	lastBetCalled = true;
+	int temp = investLastRaiser - investAllin;
+	if(temp < amountNotCalledLastRaise)
+		amountNotCalledLastRaise = temp;
+}
+
+
+

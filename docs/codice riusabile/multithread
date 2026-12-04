@@ -1,0 +1,491 @@
+package com.calculator;
+
+import java.util.Arrays;
+import java.util.Random;
+
+import com.basic.Carta;
+import com.basic.CoppiaCarte;
+import com.basic.Punto;
+import com.basic.WinningOdds;
+import com.utili.Mazzo;
+
+/**
+ * This class is useful for calculating the winning odds for a certain number of players and a certain board,
+ * which may be undefined.
+ * @see WinningOdds
+ * @author alex
+ *
+ */
+public class OddsCalculator {
+
+	private static CoppiaCarte[] holecards;
+	private static int numGiocatori;
+	private static int[] contVittorie;
+	private static Punto[] punti;
+	private static Punto[] puntiFlop;
+	private static Punto[] puntiTurn;
+	private static Carta[] deck;
+	private static int[][] threadIndexes;
+	private static final int CBN_TWOPLAYERS_NOBOARD = 1712304;
+	private static final int CBN_THREEPLAYERS_NOBOARD = 1370754;
+	private static final int CBN_FOURPLAYERS_NOBOARD = 1086008;
+	
+	
+	private static final int TRIALS = 1000000;
+	
+	/**
+	 * Returns a {@link WinningOdds} object containing information about the winning odds.
+	 * @param carte an array containing the holecards of each player
+	 * @param board the common cards, <code>null</code> if there isn't any
+	 */
+    public static WinningOdds calcola(CoppiaCarte[] carte, Carta[] board){
+
+    	//se il giocatore è uno solo ritorna 100
+        if(carte.length == 1){
+            WinningOdds odds = new WinningOdds(new double[]{100});
+            return odds;
+        }
+    	
+        holecards = carte;
+        numGiocatori = carte.length;
+    	Mazzo m = Mazzo.getMazzo();
+        punti = new Punto[numGiocatori];
+        puntiFlop = new Punto[numGiocatori];
+        puntiTurn = new Punto[numGiocatori];
+        contVittorie = new int[numGiocatori];//contatore delle vittorie
+        double cbn;//coefficente binomiale
+        int k = 5;
+        
+        //rimuovo le carte dal mazzo
+        for(int i = 0; i < numGiocatori; i++){
+            m.remove(carte[i].getPrimaCarta());
+            m.remove(carte[i].getSecondaCarta());
+        }
+        
+        if(board != null){
+	        for(int i = 0; i < board.length && board[i] != null; i++){
+	            m.remove(board[i]);
+	        }
+	        
+	      //conta le carte del board
+	        for(int i = 0; i < 5; i++){
+	            if(board[i] != null)
+	                k--;
+	        }
+        }
+        else
+        	board = new Carta[5];
+        
+        //n sono le carte rimaste nel mazzo
+        int n = 52 - (numGiocatori * 2) - (5 - k);
+        
+        if(k == 5){//ottimizzazione
+        	if(numGiocatori == 2)
+        		cbn = CBN_TWOPLAYERS_NOBOARD;
+        	else if(numGiocatori == 3)
+        		cbn = CBN_THREEPLAYERS_NOBOARD;
+        	else if (numGiocatori == 4)
+        		cbn = CBN_FOURPLAYERS_NOBOARD;
+        	else
+        		cbn = fattoriale(n) / (fattoriale(k) * fattoriale(n-k));
+        }
+        else
+        	cbn = fattoriale(n) / (fattoriale(k) * fattoriale(n-k));
+
+        //converto mazzo in array
+        deck = new Carta[n];
+        deck = m.toArray(deck);
+        
+        //se il board è vuoto
+        //PREFLOP
+        if(k == 5){
+        	//runna tanti thread quanti sono i processori
+        	int cores = Runtime.getRuntime().availableProcessors();
+        	
+        	if(threadIndexes == null)
+        		initThreadIndexes((int)cbn, 1, n);
+        	
+        	Thread thread;
+        	
+            for(int i = 0; i < 1; i++){
+            	thread = new OddsCalculatorHelper(i);
+            	thread.start();
+            	try {
+					thread.join();
+				} catch (InterruptedException e) {
+					e.printStackTrace();
+				}
+            }
+        }
+
+        //FLOP
+        else if(k == 2){
+            for(n--; n > 0; n--){
+                board[3] = deck[n];
+                for(int i = n-1; i >= 0; i--){
+                    board[4] = deck[i];
+
+                    calcolaVincitori(board, punti);
+                }
+            }
+        }
+
+        //TURN
+        else if(k == 1){
+            for(n--; n >= 0; n--){
+                board[4] = deck[n];
+                
+                calcolaVincitori(board, punti);
+            }
+        }
+
+        double[] odds = new double[numGiocatori];
+        
+        for(int i = 0; i < numGiocatori; i++){
+            odds[i] = (100.0 * contVittorie[i]) / cbn;
+        }
+ 
+        WinningOdds winningOdds = new WinningOdds(odds);
+        
+        return winningOdds;
+    }
+    
+    
+    
+    private static void initThreadIndexes(int cbn, int cores, int nCards){
+    	int cont = 0;
+    	int contThread = 0;
+    	int n = new Integer(nCards);
+    	int span = cbn / cores;
+    	threadIndexes = new int[cores][];
+    	
+    	for(n--; n > 3; n--){
+            for(int i = n-1; i > 2; i--){
+                for(int j = i-1; j > 1; j--){
+                    for(int p = j-1; p > 0; p--){
+                        for(int h = p-1; h >= 0; h--){
+                            if(++cont == span){
+                            	threadIndexes[contThread] = new int[]{n, i, j, p, h};
+                            	cont = 0;
+                            	contThread++;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    
+    
+    
+    private static Carta[] randomBoard(Carta[] deck){
+    	
+    	Carta[] board = new Carta[5];
+    	Random random = new Random();
+    	
+    	for(int i = 0; i < 5; i++)
+    		board[i] = deck[random.nextInt(deck.length)];
+    	
+    	return board;
+    	
+    }
+    
+    
+    private static synchronized void addResults(int[] contVittorieThread){
+    	
+    	for(int i = 0; i < numGiocatori; i++)
+    		contVittorie[i] += contVittorieThread[i];
+    	
+    }
+    
+    
+    
+    private static double fattoriale(double n){
+        if (n == 0)
+            return 1;
+        return n*fattoriale(n-1);
+    }
+    
+    
+    
+    
+    private static class OddsCalculatorHelper extends Thread{
+    	
+    	private int id;
+    	private Punto[] punti;
+    	private int[] contVittorieThread;
+    	
+    	OddsCalculatorHelper(int id){
+    		this.id = id;
+    		punti = new Punto[numGiocatori];
+    		contVittorieThread = new int[numGiocatori];
+    	}
+    	
+    	
+    	
+    	public void run(){
+    		
+    		Carta[] board = new Carta[5];
+    		int[] startIndexes;
+    		if(id == 0){
+    			int n = deck.length - 1;
+    			startIndexes = new int[]{n, n - 1, n - 2, n - 3, n - 3};
+    		}
+    		else{
+    			int[] lastThreadIndexes = threadIndexes[id - 1];
+    			startIndexes = new int[]{lastThreadIndexes[0], lastThreadIndexes[1], lastThreadIndexes[2],
+    					lastThreadIndexes[3], new Integer(lastThreadIndexes[4] - 1)};
+    		}
+    		int[] endIndexes = threadIndexes[id];
+    		boolean[] lastIndex = new boolean[]{false, false, false, false};
+    		boolean firstIteration = true;
+    		int n, i, j, p, h;
+    		
+    		for(n = startIndexes[0]; n >= endIndexes[0]; n--){
+    			if(n == endIndexes[0])
+    				lastIndex[0] = true;
+    			if(firstIteration == false)
+    				i = n - 1;
+    			else
+    				i = startIndexes[1];
+    			
+    			board[0] = deck[n];
+    			
+    			for(; (lastIndex[0] == false || lastIndex[0] == true && i >= endIndexes[1]) && i > 2; i--){
+    				if(i == endIndexes[1] && lastIndex[0] == true)
+    					lastIndex[1] = true;
+    				if(firstIteration == false)
+        				j = i - 1;
+        			else
+        				j = startIndexes[2];
+    				
+    				board[1] = deck[i];
+    				
+    				for(; (lastIndex[1] == false || lastIndex[1] == true && j >= endIndexes[2]) && j > 1; j--){
+        				if(j == endIndexes[2] && lastIndex[1] == true)
+        					lastIndex[2] = true;
+        				if(firstIteration == false)
+            				p = j - 1;
+            			else
+            				p = startIndexes[3];
+        				
+        				board[2] = deck[j];
+        				calcolaPuntoAlFlop(board);
+        				
+        				for(;(lastIndex[2] == false || lastIndex[2] == true && p >= endIndexes[3]) && p > 0; p--){
+            				if(p == endIndexes[3] && lastIndex[2] == true)
+            					lastIndex[3] = true;
+            				if(firstIteration == false)
+                				h = p - 1;
+                			else
+                				h = startIndexes[4];
+            				
+            				board[3] = deck[p];
+            				calcolaPuntoAlTurn(board);
+            				
+            				for(; (lastIndex[3] == false || 
+            						lastIndex[3] == true && h >= endIndexes[4]) && h >= 0; h--){
+            					if(firstIteration == true)
+            						firstIteration = false;
+            					
+            					board[4] = deck[h];
+            					calcolaVincitori(board);
+            				}
+        				}
+    				}
+    			}
+    		}
+
+    		addResults(contVittorieThread);
+    	}
+    	
+    	
+    	
+    	private void calcolaPuntoAlFlop(Carta[] board){
+        	for(int npl = 0; npl < numGiocatori; npl++){
+                puntiFlop[npl] = PokerHandCalculator.calcolaFlop(holecards[npl], board);
+                
+            }
+        }
+        
+        private void calcolaPuntoAlTurn(Carta[] board){
+        	for(int npl = 0; npl < numGiocatori; npl++){
+                puntiTurn[npl] = PokerHandCalculator.calcolaTurn(holecards[npl], board, puntiFlop[npl]);
+                
+            }
+        }
+    	
+    	private void calcolaVincitori(Carta[] board){
+        	//ciclo che setta il punto ad ogni giocatore
+            for(int npl = 0; npl < numGiocatori; npl++){
+            	punti[npl] = PokerHandCalculator.calcolaRiver(holecards[npl], board, puntiTurn[npl]);
+                
+            }
+
+            if(numGiocatori == 2){
+            	int res = punti[0].compareTo(punti[1]);
+            	
+            	if(res > 0){
+            		contVittorieThread[0]++;
+            	}
+            	else if(res < 0){
+            		contVittorieThread[1]++;
+            	}
+            }
+            else{
+            	int[] puntiBoard = new int[numGiocatori];
+            	boolean someoneLost = false;
+            	boolean spare = false;
+            	int max = -1, winner = -1, comparison;
+            	
+            	//conta le vittorie e le sconfitte per ogni combinazione di giocatori
+            	//le vittorie valgono +1, le sconfitte -1
+            	for(int playerA = 0; playerA < numGiocatori - 1; playerA++){
+            		for(int playerB = playerA + 1; playerB < numGiocatori; playerB++){
+            			int res = punti[playerA].compareTo(punti[playerB]);
+            			
+            			if(res > 0){
+            				puntiBoard[playerA]++;
+            				puntiBoard[playerB]--;
+            				someoneLost = true;
+            			}
+            			else if(res < 0){
+            				puntiBoard[playerA]--;
+            				puntiBoard[playerB]++;
+            				someoneLost = true;
+            			}
+            		}
+            		
+            		comparison = Integer.compare(puntiBoard[playerA], max);
+            		if(comparison > 0){
+            			max = puntiBoard[playerA];
+            			winner = playerA;
+            			spare = false;
+            		}
+            		else if(comparison == 0)
+            			spare = true;
+            	}
+            	
+            	int last = numGiocatori - 1;
+            	comparison = Integer.compare(puntiBoard[last], max);
+        		if(comparison > 0){
+        			max = puntiBoard[last];
+        			winner = last;
+        			spare = false;
+        		}
+        		else if(comparison == 0)
+        			spare = true;
+            	
+            	
+            	if(someoneLost == true){
+                	
+            		if(spare == true){
+                		for(int pos = 0; pos < numGiocatori; pos++){
+                			if(puntiBoard[pos] == max)
+                				contVittorieThread[pos]++;
+                		}
+                	}
+                	else
+                		contVittorieThread[winner]++;
+                	
+            	}
+            }
+        }
+    }
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  //TODO rimuovere, spostare tutto nel thread
+    private static void calcolaVincitori(Carta[] board, Punto[] arrPunti){
+    	//ciclo che setta il punto ad ogni giocatore
+        for(int npl = 0; npl < numGiocatori; npl++){
+        	arrPunti[npl] = PokerHandCalculator.calcolaDirettamente(holecards[npl], board);
+        }
+
+        if(numGiocatori == 2){
+        	int res = arrPunti[0].compareTo(arrPunti[1]);
+        	
+        	if(res > 0){
+        		contVittorie[0]++;
+        	}
+        	else if(res < 0){
+        		contVittorie[1]++;
+        	}
+        }
+        else{
+        	int[] puntiBoard = new int[numGiocatori];
+        	boolean someoneLost = false;
+        	boolean spare = false;
+        	int max = -1, winner = -1, comparison;
+        	
+        	//conta le vittorie e le sconfitte per ogni combinazione di giocatori
+        	//le vittorie valgono +1, le sconfitte -1
+        	for(int playerA = 0; playerA < numGiocatori - 1; playerA++){
+        		for(int playerB = playerA + 1; playerB < numGiocatori; playerB++){
+        			int res = arrPunti[playerA].compareTo(arrPunti[playerB]);
+        			
+        			if(res > 0){
+        				puntiBoard[playerA]++;
+        				puntiBoard[playerB]--;
+        				someoneLost = true;
+        			}
+        			else if(res < 0){
+        				puntiBoard[playerA]--;
+        				puntiBoard[playerB]++;
+        				someoneLost = true;
+        			}
+        		}
+        		
+        		comparison = Integer.compare(puntiBoard[playerA], max);
+        		if(comparison > 0){
+        			max = puntiBoard[playerA];
+        			winner = playerA;
+        			spare = false;
+        		}
+        		else if(comparison == 0)
+        			spare = true;
+        	}
+        	
+        	int last = numGiocatori - 1;
+        	comparison = Integer.compare(puntiBoard[last], max);
+    		if(comparison > 0){
+    			max = puntiBoard[last];
+    			winner = last;
+    			spare = false;
+    		}
+    		else if(comparison == 0)
+    			spare = true;
+        	
+        	
+        	if(someoneLost == true){
+            	
+        		if(spare == true){
+            		for(int pos = 0; pos < numGiocatori; pos++){
+            			if(puntiBoard[pos] == max)
+            				contVittorie[pos]++;
+            		}
+            	}
+            	else
+            		contVittorie[winner]++;
+            	
+        	}
+        }
+    }
+}
+
+

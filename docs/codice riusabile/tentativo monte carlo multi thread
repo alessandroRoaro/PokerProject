@@ -1,0 +1,434 @@
+package com.calculator;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.LinkedList;
+import java.util.List;
+import java.util.Random;
+import java.util.concurrent.Callable;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+
+import com.basic.Card;
+import com.basic.PokerHand;
+import com.basic.WinningOdds;
+import com.utili.Deck;
+
+/**
+ * This class is useful for calculating the winning odds for a certain number of players and a certain board,
+ * which may be undefined.
+ * @see WinningOdds
+ * @author alex
+ *
+ */
+public class OddsCalculator {
+
+	private static Card[] firstCards;
+	private static Card[] secondCards;
+	private static Card[] deck;
+	private static int numPlayers;
+	private static int[] contVittorie;
+	private static PokerHand[] hands;
+	private static PokerHand[] flopHands;
+	private static PokerHand[] turnHands;
+	
+	private static final int CBN_TWOPLAYERS_NOBOARD = 1712304;
+	private static final int CBN_THREEPLAYERS_NOBOARD = 1370754;
+	private static final int CBN_FOURPLAYERS_NOBOARD = 1086008;
+
+	/**
+	 * Returns a {@link WinningOdds} object containing information about the winning odds.
+	 * @param carte an array containing the holecards of each player
+	 * @param board the common cards, <code>null</code> if there isn't any
+	 */
+    public static WinningOdds calculate(Card[] firstCards, Card[] secondCards, Card[] board){
+    	numPlayers = firstCards.length;
+    	
+    	//se il giocatore è uno solo ritorna 100
+        if(numPlayers == 1){
+            WinningOdds odds = new WinningOdds(new double[]{100});
+            return odds;
+        }
+    	
+        LinkedList<Card> cardsRemoved = new LinkedList<>();
+        OddsCalculator.firstCards = firstCards;
+        OddsCalculator.secondCards = secondCards;
+        hands = new PokerHand[numPlayers];
+        flopHands = new PokerHand[numPlayers];
+        turnHands = new PokerHand[numPlayers];
+        contVittorie = new int[numPlayers];//contatore delle vittorie
+        double cbn;//coefficente binomiale
+        int k = 5;
+        
+        //rimuovo le carte dal mazzo
+        for(int i = 0; i < numPlayers; i++){
+            cardsRemoved.add(firstCards[i]);
+            cardsRemoved.add(secondCards[i]);
+        }
+        
+        if(board != null){
+	        for(int i = 0; i < board.length && board[i] != null; i++){
+	            cardsRemoved.add(board[i]);
+	            k--;
+	        }
+        }
+        else
+        	board = new Card[5];
+        
+        //n sono le carte rimaste nel mazzo
+        int n = 52 - (numPlayers * 2) - (5 - k);
+        
+        if(k == 5){//ottimizzazione
+        	if(numPlayers == 2)
+        		cbn = CBN_TWOPLAYERS_NOBOARD;
+        	else if(numPlayers == 3)
+        		cbn = CBN_THREEPLAYERS_NOBOARD;
+        	else if (numPlayers == 4)
+        		cbn = CBN_FOURPLAYERS_NOBOARD;
+        	else
+        		cbn = factorial(n) / (factorial(k) * factorial(n-k));
+        }
+        else
+        	cbn = factorial(n) / (factorial(k) * factorial(n-k));
+
+        deck = Deck.createNewDeck(cardsRemoved);
+       
+        //se il board è vuoto
+        //PREFLOP
+        if(k == 5){
+        	for(n--; n > 3; n--){
+                board[0] = deck[n];
+                for(int i = n-1; i > 2; i--){
+                    board[1] = deck[i];
+                    for(int j = i-1; j > 1; j--){
+                        board[2] = deck[j];
+                        calculateHandAtFlop(board);
+                        
+                        for(int p = j-1; p > 0; p--){
+                            board[3] = deck[p];
+                            calculateHandAtTurn(board);
+                            
+                            for(int h = p-1; h >= 0; h--){
+                                board[4] = deck[h];
+                                calculateHandAtRiver(board);
+                                calculateWinners();
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        //FLOP
+        else if(k == 2){
+        	calculateHandAtFlop(board);
+        	
+            for(n--; n > 0; n--){
+                board[3] = deck[n];
+                
+                calculateHandAtTurn(orderBoard(board));
+                
+                for(int i = n-1; i >= 0; i--){
+                    board[4] = deck[i];
+                    calculateHandAtRiver(orderBoard(board));
+                    calculateWinners();
+                }
+            }
+        }
+
+        //TURN
+        else if(k == 1){
+        	Card[] arr;
+        	
+            for(n--; n >= 0; n--){
+                board[4] = deck[n];
+                arr = orderBoard(board);
+                
+                for(int npl = 0; npl < numPlayers; npl++){
+                    hands[npl] = HandCalculator.calculateDirectly(firstCards[npl], 
+                    		secondCards[npl], arr);
+                }
+                calculateWinners();
+            }
+        }
+
+        double[] odds = new double[numPlayers];
+        
+        for(int i = 0; i < numPlayers; i++){
+            odds[i] = (100.0 * contVittorie[i]) / cbn;
+        }
+ 
+        WinningOdds winningOdds = new WinningOdds(odds);
+        
+        return winningOdds;
+    }
+    
+    
+    
+    
+    
+    
+    private static double factorial(double n){
+        if (n == 0)
+            return 1;
+        return n*factorial(n-1);
+    }
+    
+    
+    private static void calculateHandAtFlop(Card[] board){
+    	for(int npl = 0; npl < numPlayers; npl++){
+            flopHands[npl] = HandCalculatorForOdds.calculateFlop(firstCards[npl], secondCards[npl], board);
+        }
+    }
+    
+    private static void calculateHandAtTurn(Card[] board){
+    	for(int npl = 0; npl < numPlayers; npl++){
+            turnHands[npl] = HandCalculatorForOdds.calculateTurn(firstCards[npl], 
+            		secondCards[npl], board, flopHands[npl]);
+        }
+    }
+    
+    private static void calculateHandAtRiver(Card[] board){
+    	
+        for(int npl = 0; npl < numPlayers; npl++){
+            hands[npl] = HandCalculatorForOdds.calculateRiver(firstCards[npl], 
+            		secondCards[npl], board, turnHands[npl]);
+        }
+    	
+    }
+    
+    
+    
+    private static void calculateWinners(){
+
+        if(numPlayers == 2){
+        	
+        	int res = hands[0].compareTo(hands[1]);
+
+        	if(res > 0){
+        		contVittorie[0]++;
+        	}
+        	else if(res < 0){
+        		contVittorie[1]++;
+        	}
+        }
+        else{//multi player
+        	boolean greaterThan, greaterThanEqual;
+        	
+        	for(int playerA = 0; playerA < numPlayers; playerA++){
+        		greaterThan = greaterThanEqual = true;
+        		
+        		for(int playerB = 0; playerB < numPlayers; playerB++){
+        			if(playerB == playerA)
+        				continue;
+        			
+        			int res = hands[playerA].compareTo(hands[playerB]);
+        			
+        			if(res < 0){
+        				greaterThan = greaterThanEqual = false;
+        				break;
+        			}
+        			else if(res == 0)
+        				greaterThan = false;
+        		}
+        		
+        		if(greaterThan){
+        			contVittorie[playerA]++;
+        			break;
+        		}
+        		else if(greaterThanEqual)
+        			break;
+        	}
+        	
+        }
+    }
+    
+    
+    
+    private static Card[] orderBoard(Card[] board){
+
+    	Card t;
+    	Card[] arr = new Card[5];
+    	System.arraycopy(board, 0, arr, 0, board.length);
+    	
+        for(int i = 1; i < arr.length; i++){
+        	if(arr[i] == null)
+        		return arr;
+        	
+            for(int j = i; j > 0; j--){
+                if(arr[j].isStronger(arr[j-1])){
+                     t = arr[j];
+                     arr[j] = arr[j-1];
+                     arr[j-1] = t;
+                }
+            }
+        }
+        
+        return arr;
+    	
+    }
+    
+    
+    /**
+     * Calculates the winning odds for the given hands, using the Monte Carlo approach.
+     * @param firstCards the first cards of the holecards
+     * @param secondCards the second cards of the holecards
+     * @param trials the number of trials for the monte carlo calculation
+     * @return a WinningOdds object containing the results of the calculation
+     */
+    public static WinningOdds calculateMonteCarlo(Card[] firstCards, Card[] secondCards, int trials){
+    	
+    	numPlayers = firstCards.length;
+    	
+    	//se il giocatore è uno solo ritorna 100
+        if(numPlayers == 1){
+            WinningOdds odds = new WinningOdds(new double[]{100});
+            return odds;
+        }
+    	
+        LinkedList<Card> cardsRemoved = new LinkedList<>();
+        OddsCalculator.firstCards = firstCards;
+        OddsCalculator.secondCards = secondCards;
+        hands = new PokerHand[numPlayers];
+        contVittorie = new int[numPlayers];//contatore delle vittorie
+        
+        //rimuovo le carte dal mazzo
+        for(int i = 0; i < numPlayers; i++){
+            cardsRemoved.add(firstCards[i]);
+            cardsRemoved.add(secondCards[i]);
+        }
+        
+        deck = Deck.createNewDeck(cardsRemoved);
+    	
+        //creates the threads
+        int cpus = Runtime.getRuntime().availableProcessors();
+        ExecutorService pool = Executors.newFixedThreadPool(cpus);
+        List<MonteCarloTask> tasks = new ArrayList<MonteCarloTask>(); 
+        
+        for (int i = 0; i < cpus; i++) {
+          tasks.add(new MonteCarloTask(trials / cpus));
+        }          
+        
+        try {
+			pool.invokeAll(tasks);
+		} catch (InterruptedException e) {
+			e.printStackTrace();
+		}
+        
+    	double[] odds = new double[numPlayers];
+        
+        for(int i = 0; i < numPlayers; i++){
+            odds[i] = (100.0 * contVittorie[i]) / trials;
+        }
+ 
+        WinningOdds winningOdds = new WinningOdds(odds);
+        
+        return winningOdds;
+    	
+    }
+    
+    
+    
+    
+    private static void randomBoard(Card[] board){
+    	
+    	Random random = new Random();
+    	
+    	for(int i = 0; i < 5; i++){
+    		board[i] = deck[random.nextInt(deck.length)];
+    	}
+    	
+    	Card t;
+    	for(int i = 1; i < board.length; i++){
+        	
+            for(int j = i; j > 0; j--){
+                if(board[j].isStronger(board[j-1])){
+                     t = board[j];
+                     board[j] = board[j-1];
+                     board[j-1] = t;
+                }
+            }
+        }
+    	
+    }
+    
+    
+    
+    private static class MonteCarloTask implements Callable<Void> {
+    	  private int trials;
+    	  
+    	  public MonteCarloTask(int trials) {
+    	    this.trials = trials;
+    	  }
+    	 
+    	  @Override
+    	  public Void call() throws Exception {
+    		  Card[] board = new Card[5];
+    		  
+    		  for(int i = 0; i < trials; i++){
+    	    		randomBoard(board);
+    	    		//System.out.println(Arrays.toString(board));
+    	    		for(int npl = 0; npl < numPlayers; npl++){
+    	                hands[npl] = HandCalculator.calculateDirectly(firstCards[npl], 
+    	                		secondCards[npl], board);
+    	            }
+    	            calculateWinners();
+    	    		
+    	      }
+    		  return null;
+    	  }
+	}
+    
+    
+    private static void calculateWinnersForMultiThread(){
+    	
+        if(numPlayers == 2){
+        	
+        	int res = hands[0].compareTo(hands[1]);
+
+        	if(res > 0){
+        		incrementWinsCont(0);
+        	}
+        	else if(res < 0){
+        		incrementWinsCont(1);
+        	}
+        }
+        else{//multi player
+        	boolean greaterThan, greaterThanEqual;
+        	
+        	for(int playerA = 0; playerA < numPlayers; playerA++){
+        		greaterThan = greaterThanEqual = true;
+        		
+        		for(int playerB = 0; playerB < numPlayers; playerB++){
+        			if(playerB == playerA)
+        				continue;
+        			
+        			int res = hands[playerA].compareTo(hands[playerB]);
+        			
+        			if(res < 0){
+        				greaterThan = greaterThanEqual = false;
+        				break;
+        			}
+        			else if(res == 0)
+        				greaterThan = false;
+        		}
+        		
+        		if(greaterThan){
+        			incrementWinsCont(playerA);
+        			break;
+        		}
+        		else if(greaterThanEqual)
+        			break;
+        	}
+        	
+        }
+    }
+    
+    private static synchronized void incrementWinsCont(int playerInd){
+    	
+    	contVittorie[playerInd]++;
+    	
+    }
+    
+}
+
